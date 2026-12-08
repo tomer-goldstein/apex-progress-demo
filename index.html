@@ -1,0 +1,1180 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="יומן המדידות האישי של מועדון APEX">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23cefa56%22%2F%3E%3Cpath%20d%3D%22M12%2049l16-34h10l15%2034H41l-8-21-5%2012h8l3%209z%22%20fill%3D%22%23171d1a%22%2F%3E%3C%2Fsvg%3E%0D%0A" type="image/svg+xml">
+  <style>@charset "UTF-8";
+:root{color-scheme:light;--bg:#f5f6f0;--white:#fff;--ink:#191e19;--sub:#62695f;--line:#e1e5da;--dark:#181f19;--lime:#d0f762;--lime-dark:#354509;--radius:20px;--shadow:0 12px 28px rgba(27,37,22,.052);font-family:Arial,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-size:15px}button,input,select,textarea{font:inherit}button,a,input,select,textarea,summary{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:disabled{cursor:wait;opacity:.55}a{color:inherit}a.btn{text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #769622;outline-offset:3px}h1,h2,h3,p{margin:0}p{line-height:1.55}h1{font-size:clamp(34px,4.3vw,54px);font-weight:850;letter-spacing:-.055em;line-height:1.05}h2{font-size:23px;line-height:1.2;letter-spacing:-.032em}h3{font-size:17px}input,select,textarea{color:var(--ink);width:100%;background:#fff;border:1px solid #d8ddd2;border-radius:12px;min-height:46px;padding:10px 12px}input[readonly]{background:#f7f8f3}input[type=number],input[type=date],input[type=email],input[type=password]{direction:ltr;text-align:start}textarea{min-height:90px;resize:vertical}label{display:grid;gap:6px;font-size:14px;font-weight:650;color:#292f29}form{display:grid;gap:14px}fieldset{border:1px solid var(--line);border-radius:12px;margin:0;min-width:0}legend{font-weight:750;padding-inline:6px}summary{cursor:pointer}progress{width:100%;max-width:210px;height:8px;appearance:none;accent-color:#8ca624;border:0;border-radius:10px;overflow:hidden}progress::-webkit-progress-bar{background:#e9ecdf}progress::-webkit-progress-value{background:#93b131}progress::-moz-progress-bar{background:#93b131}
+.icon{flex:none;display:inline-block;vertical-align:middle}.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.quiet{color:var(--sub);font-weight:450}.dot{opacity:.45}.warning,.form-error{color:#a53329;font-size:14px;font-weight:650}.form-error:empty{display:none}.lead{color:var(--sub);font-size:16px}.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);min-width:0}.block{padding:22px;margin-block:16px}.block>h2{margin-bottom:15px}.btn,.text-btn,.icon-btn,.chip,.nav-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;text-decoration:none;line-height:1.15;font-weight:750;color:inherit;transition:background .18s,transform .18s,box-shadow .18s}.btn{min-height:45px;padding:0 16px;border-radius:12px;white-space:normal}.btn:hover,.chip:hover{transform:translateY(-1px)}.primary{background:var(--lime);color:#20290f;box-shadow:0 3px 0 #a7cc3c32}.primary:hover{background:#dbff7b;box-shadow:0 6px 16px #a6ca4540}.secondary{background:#fff;border:1px solid #dfe4d7}.secondary:hover{background:#f1f4e9}.text-btn{min-height:38px;background:transparent;color:#3c4b24;border-radius:9px;padding:0 7px}.text-btn:hover,.icon-btn:hover{background:#edf1e5}.icon-btn{min-width:38px;min-height:38px;background:transparent;border-radius:10px;color:#435240}.inline-actions{display:flex;flex-wrap:wrap;align-items:center;gap:9px}.back{margin-bottom:12px}.info-banner{display:flex;gap:9px;align-items:center;padding:13px 14px;border-radius:12px;background:#edf3df;color:#3a4c22;font-size:14px}.loading{min-height:100dvh;display:grid;place-content:center;text-align:center;gap:10px}.loading>strong{font-size:48px;font-weight:950;letter-spacing:-.1em}.loading>strong span{color:#86a623}
+.shell{display:grid;grid-template-columns:224px minmax(0,1fr);min-height:100dvh}.sidebar{background:#fff;border-inline-end:1px solid var(--line);display:flex;flex-direction:column;position:sticky;top:0;height:100dvh;padding:27px 19px 17px;z-index:4}.logo{display:inline-flex;align-items:center;gap:9px;width:max-content;color:#191e19;text-align:left}.logo-mark,.logo-mark img{display:block;flex:none}.logo b{display:block;font-size:28px;font-weight:950;letter-spacing:-.1em;line-height:.9}.logo b span{color:#86a623}.logo small{display:block;font-size:8px;line-height:1.6;letter-spacing:.28em;font-weight:850}.sidebar>.logo{margin-inline:7px 0}.sidebar nav{display:grid;gap:6px;margin-top:51px}.nav-link{justify-content:flex-start;padding-inline:13px;width:100%;min-height:47px;border-radius:11px;background:none;color:#515951;text-align:start}.nav-link:hover{background:#f2f4ec}.nav-link.active{color:#23321a;background:#eaf0df;box-shadow:inset -3px 0 #9ebc45}.sidebar .side-cta{margin-top:18px}.sidebar-bottom{margin-top:auto;display:grid;gap:4px}.brand-foot{color:#616b5f;font-size:9px;font-weight:850;letter-spacing:.15em;padding-top:18px;border-top:1px solid var(--line);margin-top:10px;text-align:center}
+.topbar{height:76px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 max(26px,calc((100% - 1160px)/2));border-bottom:1px solid var(--line);background:#fafbf7}.desktop-context,.top-actions{display:flex;align-items:center;gap:10px;white-space:nowrap}.desktop-context{font-weight:750;color:#4b5549}.status-dot{width:8px;height:8px;border-radius:50%;background:#93ac47;box-shadow:0 0 0 4px #e9eedb}.avatar{height:40px;width:40px;background:#e7eddc;color:#344223;border:1px solid #dce6cb;border-radius:50%;font-weight:800}.date-chip{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:#555f53}.preview-label{font-size:11px;padding:7px 8px;color:#3d5028;background:#eef2e7;border-radius:7px;border:1px solid #dce6cb;font-weight:750}.preview-label:hover{background:#e0ecc9}.mobile-brand,.mobile-nav{display:none}.main{max-width:1212px;margin:0 auto;padding:31px 26px 44px}.page-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:24px}.page-heading p{margin-top:7px;color:var(--sub);font-size:15px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.section-head p{color:var(--sub);font-size:13px;margin-top:3px}
+.hero{position:relative;isolation:isolate;background:#19221b;border-radius:24px;overflow:hidden;min-height:302px;color:#fff;box-shadow:0 14px 28px #18201820;display:flex;align-items:center}.hero-copy{position:relative;z-index:2;padding:29px 38px;width:59%}.hero-tag{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;color:#dbe9c2}.hero-tag span{width:7px;height:7px;border-radius:2px;background:var(--lime);transform:rotate(45deg);box-shadow:0 0 14px #c6fc5b99}.hero h2{font-size:clamp(37px,5vw,66px);font-weight:900;line-height:.96;margin:10px 0 12px;letter-spacing:-.07em}.hero h2 span{color:var(--lime)}.hero p{color:#dce3d6;margin-bottom:18px}.hero .btn{min-width:143px}.hero-art{position:absolute;inset:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 19% 58%,#758b3e83,transparent 42%),linear-gradient(114deg,#283329 7%,#222e20 33%,#182119 60%)}.hero-art::before{position:absolute;content:"";inset:0;opacity:.18;background:repeating-linear-gradient(145deg,transparent 0 36px,#abc07e50 37px,transparent 38px 75px),repeating-linear-gradient(45deg,transparent 0 36px,#abc07e46 37px,transparent 38px 75px);mask-image:linear-gradient(to right,#000 18%,transparent 76%)}.orbit{width:380px;height:380px;position:absolute;top:-39px;left:4%;border:1px solid #c5e49345;border-radius:50%;box-shadow:0 0 0 22px #b5d78010,0 0 0 44px #b5d7800d;transform:scaleX(1.4) rotate(-20deg)}.plate{position:absolute;left:12%;top:47%;width:275px;aspect-ratio:1;z-index:2;border-radius:50%;transform:translateY(-50%) rotate(-22deg) skew(-12deg,3deg) scaleX(.93);background:repeating-radial-gradient(ellipse at 49% 49%,transparent 0 2px,#fff1 3px 4px),conic-gradient(from 20deg,#b5d566,#3e5226,#748e46,#89ad48,#334427,#badb79);border:6px solid #a4bd71;box-shadow:4px 6px 0 #5c713b,8px 10px 0 #354826,12px 13px 0 #24331d,23px 23px 27px #10190e,inset 0 0 0 8px #344723,inset 0 0 0 11px #a8c77460}.plate-inner{position:absolute;inset:18%;border-radius:50%;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:17% 0 13%;background:radial-gradient(circle,#4d6132 0,#778f49 66%,#263b1d 100%);border:1px solid #bdd681;box-shadow:inset 0 0 0 5px #2a4129,inset 0 0 0 7px #658143;transform:rotate(25deg);color:#dcecae;text-shadow:1px 2px 1px #172512;font-size:35px;line-height:1;font-weight:950;letter-spacing:-.08em}.plate-inner i{display:block;width:39px;height:39px;border-radius:50%;border:4px solid #a2b778;background:#111d14;box-shadow:inset 2px 2px 6px #020703,0 0 0 4px #3e552d;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}.plate-inner small{font-size:10px;letter-spacing:.23em}.plate-shadow{position:absolute;left:8%;top:78%;width:330px;height:52px;border-radius:50%;background:#080c08;filter:blur(18px);opacity:.8;transform:rotate(-9deg)}.hero-index{position:absolute;left:23px;bottom:20px;font-size:9px;color:#d4e5b7;letter-spacing:.25em;line-height:1.4;text-align:left}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:15px 0 28px}.stat{display:flex;align-items:center;gap:11px;padding:13px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);min-width:0}.stat strong,.stat small{display:block}.stat strong{font-size:26px;line-height:1;font-weight:850}.stat strong span{font-size:15px;color:#677064}.stat small{font-size:12px;color:var(--sub);margin-top:5px}.exercise-icon,.empty-icon{width:40px;height:40px;display:inline-grid;place-items:center;flex:none;border-radius:11px;background:#edf0e7;color:#5a6849}.exercise-icon.strength{background:#e8f1d4;color:#4f681e}.exercise-icon.skill{background:#eae7f5;color:#55427b}.exercise-icon.engine{background:#faead7;color:#80501f}.exercise-icon.control{background:#e4eff0;color:#356268}.home-sections{display:grid;grid-template-columns:1fr 1fr;gap:17px}.domain-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.domain-card,.exercise-row{width:100%;min-width:0;display:flex;align-items:center;gap:9px;text-align:start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;color:var(--ink);transition:background .18s,border-color .18s}.domain-card:hover,.exercise-row:hover{background:#f8faef;border-color:#c9d5b6}.domain-text{flex:1}.domain-text strong,.domain-text small,.exercise-row strong,.exercise-row small{display:block}.domain-text small,.exercise-row small{font-size:11px;color:var(--sub);margin-top:4px}.domain-card>.icon{color:#637653}.domain-card .exercise-icon{width:37px;height:37px}.recent{padding-inline:11px}.baseline{display:grid;grid-template-columns:auto minmax(125px,1fr) minmax(80px,1fr) auto;align-items:center;gap:12px;padding:13px 15px;margin-top:19px}.baseline p{color:var(--sub);font-size:13px}
+.empty{padding:25px 12px;text-align:center;display:grid;justify-items:center;gap:7px}.empty p{font-size:14px;color:var(--sub)}.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}.searchbox{position:relative;display:flex;align-items:center;flex:1 1 230px;min-width:0}.searchbox input{padding-inline-start:38px}.searchbox>.icon{position:absolute;inset-inline-start:12px;color:#62715e;pointer-events:none}.chips{display:flex;align-items:center;flex-wrap:wrap;gap:5px}.chip{white-space:nowrap;min-height:39px;padding:0 12px;border-radius:30px;background:#fff;border:1px solid var(--line);font-size:13px}.chip.selected{background:#e5efcf;border-color:#b4c997;color:#30421e}.date-filters,.report-filters{display:flex;align-items:end;gap:10px;flex-wrap:wrap}.date-filters label{min-width:115px}.exercise-list{padding:4px 12px}.exercise-row{border:0;border-bottom:1px solid var(--line);border-radius:0;min-height:64px}.exercise-row:last-child{border-bottom:0}.exercise-row span:nth-child(2){margin-inline-end:auto}.exercise-row>.quiet{font-size:12px}.exercise-row small{text-align:right}.badge{border-radius:7px;padding:4px 7px;font-weight:750;font-size:12px;display:inline-flex;align-items:center;justify-content:center;line-height:1.2;background:#eef1ea;color:#4c554b;text-align:center;width:max-content;max-width:100%}.badge.level{min-width:25px}.l-d{background:#e9eaf1;color:#48495f}.l-c{background:#e3efef;color:#265d5c}.l-b{background:#ede8f8;color:#554279}.l-a{background:#e4efc5;color:#435a17}.measurement{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;align-items:center;column-gap:11px;padding:13px 14px;border-bottom:1px solid var(--line)}.measurement:last-child{border-bottom:0}.measurement.compact{padding:8px 0;column-gap:8px}.measurement.compact .exercise-icon{width:34px;height:34px}.measurement-main,.measurement-meta{display:grid;gap:4px;min-width:0}.measurement-main>span,.measurement-main>small,.measurement-meta>time{font-size:12px;color:var(--sub);overflow-wrap:anywhere}.measurement-meta{justify-items:end}.measurement .milestone{color:#774b14}.row-actions{display:flex;gap:2px}.row-actions .text-btn{font-size:13px}
+.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.metric{padding:16px;display:grid;gap:6px;align-content:start}.metric small,.metric time,.member-metrics small,.member-metrics time{color:var(--sub);font-size:12px}.criteria{display:grid;gap:6px;margin-block:8px}.criteria>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 11px;background:#f5f7f0;border-radius:8px;font-size:13px;text-align:left}.entry-date{padding:11px 13px;display:flex;align-items:center;justify-content:space-between;margin:13px 0;max-width:430px}.entry-date span{display:flex;align-items:center;gap:7px}.entry-date input{width:auto;max-width:143px}.entry-layout{display:grid;grid-template-columns:1fr 1fr;gap:18px}.entry-layout>section{min-width:0}.picker{max-height:520px;overflow:auto}.sticky-actions{display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;position:sticky;bottom:0;background:var(--bg);z-index:1}.draft{padding:13px;margin-bottom:9px}.draft header,.manager-choice,.member-exercise summary,.member-unmeasured{display:flex;align-items:center;gap:11px}.draft header .icon-btn,.manager-choice>.btn,.member-exercise summary>.quiet,.member-unmeasured>.quiet{margin-inline-start:auto}.draft header small{color:var(--sub);font-size:12px;display:block;text-align:right}.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.check{display:flex;align-items:center;gap:8px;min-height:38px}.check input{appearance:auto;width:19px;height:19px;min-height:0;margin:0;accent-color:#688626;flex:none}.unit-input{display:flex;align-items:center;position:relative;min-width:0}.unit-input span{position:absolute;right:10px;color:#697066;font-size:11px;pointer-events:none}.unit-input input{padding-right:62px}.optional summary{color:#4d5f36;font-weight:700;font-size:13px;margin-bottom:7px}.optional small{font-weight:450;color:var(--sub)}.profile-form,.invite-box{max-width:550px}.profile-form .btn{justify-self:start}
+.report-controls{display:flex;align-items:end;gap:10px;flex-wrap:wrap;padding:14px}.report-controls label{flex:1;min-width:115px}.manager-choice{margin-block:14px;padding:17px;flex-wrap:wrap}.manager-choice h2{font-size:19px;margin-bottom:4px}.manager-choice strong{font-size:18px}.manager-choice p{font-size:13px;color:var(--sub)}.manager-choice .warning{color:#a53329}.manager-choice details{margin-top:5px;color:#43582c}.report-filters{margin-bottom:11px}.report-filters label:not(.check){flex:1;min-width:120px}.report-filters .searchbox{flex:2}.report-filters .check{padding-inline:3px 7px}.table-scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:right;min-width:575px}th,td{padding:11px 9px;border-bottom:1px solid var(--line);white-space:nowrap}th{background:#f4f6ef;color:#4d5b44;font-size:13px}td .quiet{display:block}.member-exercises{display:grid;gap:8px}.member-unmeasured,.member-exercise summary{padding:11px 13px}.member-exercise summary::marker{content:""}.member-exercise summary::before{content:"+";width:16px;color:#5d713f;font-size:20px}.member-exercise[open] summary::before{content:"−"}.member-inner{border-top:1px solid var(--line);padding:13px}.member-inner>h3,.member-inner>.info-banner{margin-top:14px}.member-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.member-metrics>div{display:grid;align-content:start;gap:5px;background:#f5f7f1;border-radius:10px;padding:9px;min-width:0}.member-metrics strong{font-size:13px}.invite-box{display:grid;gap:12px}.invite-box>h2{margin-bottom:0}.invite-box .text-btn{justify-self:start}
+.auth{min-height:100dvh;display:grid;grid-template-columns:minmax(345px,.8fr) 1.2fr}.auth-panel{background:#fff;display:grid;align-content:space-between;gap:28px;padding:34px clamp(24px,6vw,105px)}.auth-form{display:grid;gap:13px;max-width:420px;width:100%;justify-self:center}.auth-form .text-btn{justify-self:start}.auth-form .primary{justify-content:space-between;padding-inline:16px}.auth-foot{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--sub)}.auth-art{position:relative;overflow:hidden;isolation:isolate;display:grid;align-items:end;padding:32px}.auth-art .hero-art .plate{width:min(52%,480px);left:22%;top:42%}.auth-art .hero-art .plate-inner{font-size:clamp(35px,6vw,83px)}.auth-art .hero-art .plate-inner small{font-size:16px}.auth-art .orbit{left:13%;top:12%;width:67%;height:auto;aspect-ratio:1}.auth-art .hero-index{display:none}.auth-art p{position:relative;z-index:2;color:#fff;text-align:left;font-size:clamp(35px,5.4vw,79px);font-weight:900;letter-spacing:-.07em;line-height:.91}.auth-art p strong{color:var(--lime)}.demo-actions{display:flex;gap:6px;flex-wrap:wrap}
+dialog{width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:18px;border:1px solid var(--line);border-radius:18px;color:var(--ink);box-shadow:0 18px 70px #10190b55;overflow:auto}dialog::backdrop{background:#17221588}dialog p,dialog h3{margin-block:8px}.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:9px;border-bottom:1px solid var(--line);margin-bottom:10px;padding-bottom:5px}.evidence{display:grid;gap:5px;max-height:210px;overflow:auto}.evidence .check{font-size:13px;border-bottom:1px solid var(--line)}.audit-entry{padding:8px 9px;border:1px solid var(--line);border-radius:10px;margin:6px 0}.audit-entry p{font-size:13px}#notices{position:fixed;inset:auto 0 22px;display:grid;justify-items:center;pointer-events:none;z-index:20}.toast{background:#202a1b;color:#fff;border-radius:12px;padding:12px 16px;max-width:calc(100vw - 28px);display:flex;align-items:center;gap:8px;box-shadow:0 8px 25px #10190b45}.toast.danger{background:#742c24}
+@media(max-width:1070px){.shell{grid-template-columns:179px minmax(0,1fr)}.sidebar{padding-inline:12px}.home-sections{grid-template-columns:1fr}.recent{padding-inline:13px}.topbar,.main{padding-inline:21px}}
+@media(max-width:720px){.shell{display:block}.sidebar,.desktop-context,.date-chip{display:none}.topbar{height:63px;padding:0 14px;position:sticky;top:0;z-index:4}.mobile-brand{display:block}.main{padding:20px 13px calc(80px + env(safe-area-inset-bottom))}.mobile-nav{display:flex;position:fixed;z-index:5;bottom:0;inset-inline:0;min-height:63px;padding:3px 8px calc(3px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -9px 26px #13220d0b}.mobile-nav .nav-link{display:flex;flex:1;flex-direction:column;gap:4px;justify-content:center;font-size:11px;padding:6px 3px;white-space:nowrap}.mobile-nav .nav-link.active{box-shadow:none}.mobile-cta>.icon{background:var(--lime);border-radius:8px;width:26px;height:26px;padding:3px}.page-heading{margin-bottom:17px;align-items:flex-start}.page-heading p{font-size:13px}.page-heading>.btn{white-space:nowrap;padding-inline:9px;font-size:12px}.hero{min-height:241px;border-radius:17px}.hero-copy{padding:20px 14px;width:70%}.hero h2{font-size:clamp(32px,9vw,42px)}.hero p{font-size:13px}.hero .btn{min-width:auto;min-height:42px}.hero .plate{width:205px;left:-43px;top:47%}.hero .orbit{width:235px;height:235px;left:-55px;top:0}.plate-inner{font-size:26px}.plate-inner i{width:29px;height:29px}.plate-inner small{font-size:8px}.hero .hero-index{left:11px;bottom:8px;font-size:7px}.hero .hero-art{background:linear-gradient(to left,#19221b 10%,#19221b00 78%),radial-gradient(ellipse at 12% 55%,#768a42 2%,#273422 55%,#182119)}.stats{gap:5px;margin:9px 0 19px}.stat{padding:8px 5px;gap:5px;border-radius:11px}.stat .exercise-icon{width:28px;height:28px;border-radius:8px}.stat .icon{width:16px;height:16px}.stat strong{font-size:20px}.stat strong span{font-size:12px}.stat small{font-size:10px}.domain-grid{gap:6px}.domain-card{padding:7px;gap:6px}.domain-card .exercise-icon{width:32px;height:32px}.domain-card .exercise-icon .icon{width:19px;height:19px}.domain-card>.icon{width:13px}.domain-text small{font-size:10px}.baseline{grid-template-columns:auto 1fr;gap:9px}.baseline .btn{justify-self:start}.home-sections{gap:15px}.auth{display:block}.auth-panel{min-height:100dvh;padding:20px;gap:23px}.auth-art{display:none}.block{padding:12px}.entry-layout{display:block}.entry-layout .section-head{margin-top:13px}.picker{max-height:245px}.sticky-actions{bottom:62px}.metric-grid{grid-template-columns:1fr}.metric{padding:11px;grid-template-columns:1fr auto}.measurement:not(.compact){grid-template-columns:auto minmax(0,1fr) auto;gap:6px;padding:9px 7px}.measurement:not(.compact) .row-actions{grid-column:2/-1}.measurement-meta .muted{max-width:112px}.member-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}#notices{bottom:75px}}
+@media(max-width:350px){.hero h2{font-size:36px}.hero .plate{left:-72px}.domain-card>.icon{display:none}.stat small{font-size:9px}.report-controls label{min-width:102px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+</style>
+  <title>APEX Progress | יומן האימונים שלי</title>
+</head>
+<body>
+  <div id="app"><main class="loading"><strong dir="ltr">APEX<span>.</span></strong><p>טוען את יומן האימונים…</p></main></div>
+  <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+  <div id="notices" role="status" aria-live="polite"></div>
+  <script type="module">const domains = { Strength:'כוח', Skill:'מיומנות', Engine:'סיבולת', Control:'שליטה' };
+const letters = ['D','C','B','A'];
+const score = level => letters.indexOf(level)+1;
+const levelLabels = { pending:'ללא שיוך חד־משמעי', below:'מתחת ל־D' };
+const localDay = () => new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+function periodRange(key) {
+  if (!/^20\d\d-(?:0[1-9]|1[0-2]|Q[1-4])$/.test(key)) throw Error('יש לבחור תקופה תקינה');
+  const [year,part]=key.split('-');
+  const quarter=part.startsWith('Q');
+  const month=quarter ? (+part[1]-1)*3+1 : +part;
+  return {start:year+'-'+String(month).padStart(2,'0')+'-01',end:new Date(Date.UTC(+year,month+(quarter?2:0),0)).toISOString().slice(0,10)};
+}
+const number = (key,label,max,min=0,step=1,optional=false,unit='') => ({key,label,kind:'number',min,max,step,optional,unit});
+const reps = number('reps','חזרות',1000,0,1,false,'חזרות');
+const load = number('load','עומס כולל',1000,0,.01,false,'ק״ג');
+const body = number('body','משקל גוף ביום הביצוע',500,1,.01,true,'ק״ג');
+const extra = number('extra','משקל נוסף',500,0,.01,true,'ק״ג');
+const assistance = number('assistance','כמות סיוע',500,0,.01,true,'ק״ג');
+const time = (key='seconds',label='משך',optional=false) => ({key,label,kind:'time',optional,unit:'דק׳:שנ׳'});
+const select = (key,label,options,optional=false) => ({key,label,kind:'select',options,optional});
+const flag = (key,label) => ({key,label,kind:'flag',optional:true});
+const variation = options => select('variant','וריאציה',options);
+const strict = flag('strict','כל החזרות בוצעו בטכניקה מלאה');
+const unbroken = flag('unbroken','בוצע ברצף');
+const tempo = flag('tempo','נשמר קצב 31x1 לאורך כל הסט');
+const aid = select('aid','אמצעי סיוע',{band:'גומייה',machine:'מכונה',foot:'סיוע ברגל',other:'אחר'});
+const apparatus = select('apparatus','מתקן',{bar:'מקבילים',rings:'טבעות',box:'ארגז'});
+const protocol = {pull:'מתח',push:'שכיבות סמיכה',squat:'סקוואט ללא משקל'};
+function fields(ex, values={}) {
+  const {id,domain}=ex;
+  if (domain==='Strength') return id==='farmer-carry'
+    ? [number('distance','מרחק',10000,.01,.01,false,'מ׳'),{...load,label:'עומס לכל יד'},body]
+    : [reps,load,body];
+  switch(id) {
+    case 'pull-up': return [variation({hang:'תלייה',band:'מתח עם גומייה',strict:'מתח Strict',weighted:'מתח עם משקל',other:'אחר'}),...(values.variant==='hang'?[time()]:[reps,...(values.variant==='band'?[{...aid,options:{light:'גומייה קלה',medium:'גומייה בינונית',heavy:'גומייה חזקה',other:'גומייה אחרת'}} ,assistance]:[]),...(values.variant==='weighted'?[{...extra,optional:false}]:[]),unbroken])];
+    case 'push-up':return [variation({incline:'שיפוע',floor:'על הרצפה',single:'רגל אחת',weighted:'משקל נוסף',other:'אחר'}),reps,...(values.variant==='incline'?[number('height','גובה השיפוע',250,0,.01,true,'ס״מ')]:[]),...(values.variant==='weighted'?[{...extra,optional:false}]:[]),...(values.variant==='floor'?[strict]:[]),unbroken];
+    case 'toes-to-bar':return [variation({knees:'הרמת ברכיים',toes:'בהונות למוט',other:'אחר'}),reps,unbroken];
+    case 'dips':return [variation({box:'על ארגז',assisted:'עם סיוע',strict:'Strict',weighted:'משקל נוסף',other:'אחר'}),reps,...(values.variant==='box'?[]:[apparatus]),...(values.variant==='assisted'?[aid,assistance]:[]),...(values.variant==='weighted'?[{...extra,optional:false}]:[]),unbroken];
+    case 'double-unders':return [variation({single:'דילוג יחיד',double:'דילוג כפול',other:'אחר'}),reps,unbroken];
+    case 'airbike':return [number('calories','קלוריות בדקה',200,0,.01,false,'קל׳')];
+    case 'burpees':return [{...reps,label:'חזרות בדקה'}];
+    case 'amrap':return [number('rounds','סבבים מלאים',1000),number('reps','חזרות נוספות',29,0,1,true),select('protocol','הרכב הסבב',{board:'5 מתח · 10 שכיבות סמיכה · 15 סקוואט',modified:'הרכב מותאם'}),time('window','משך האימון בפועל',true)];
+    case 'rdl-balance':return [time('left','רגל שמאל',true),time('right','רגל ימין',true),flag('closed','עיניים עצומות בשני הצדדים')];
+    case 'side-plank':return [select('side','צד',{right:'ימין',left:'שמאל'}),time()];
+    case 'tempo-squat':return [reps,tempo,select('quality','דרגת העומס',{light:'קל',moderate:'בינוני',challenging:'מאתגר',heavy:'כבד'}),{...load,optional:true},flag('perfect','ביצוע מדויק לכל אורך הסט')];
+    case 'tempo-pushup':return [reps,tempo,strict];
+    default:return [time()];
+  }
+}
+function secondsOf(value) {
+  if (/^\d{1,4}$/.test(String(value))) return Number(value);
+  if (!/^\d{1,3}:[0-5]\d$/.test(String(value))) return NaN;
+  const [m,s]=String(value).split(':').map(Number);
+  return 60*m+s;
+}
+const clock = s => Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+function validate(ex,input) {
+  const out={};
+  for(const f of fields(ex,input)) {
+    const v=input[f.key];
+    if(f.kind==='flag'){out[f.key]=v===true;continue}
+    if(v===undefined || v===null || v===''){
+      if(!f.optional) throw Error('יש למלא את השדה '+f.label);
+      continue;
+    }
+    if(f.kind==='select'){
+      if(!Object.hasOwn(f.options,v)) throw Error('יש לבחור אפשרות תקינה בשדה '+f.label);
+      out[f.key]=v;
+      continue;
+    }
+    const n=f.kind==='time'?secondsOf(v):/^\d+(?:\.\d{1,2})?$/.test(String(v))?Number(v):NaN;
+    if(!Number.isFinite(n)||n<(f.min??0)||n>(f.max??7200)||(f.step===1&&!Number.isInteger(n))) throw Error(f.kind==='time'?'יש להזין זמן תקין, למשל 4:45': 'יש להזין ערך תקין בשדה '+f.label);
+    out[f.key]=n;
+  }
+  if(ex.id==='rdl-balance'&&out.left===undefined&&out.right===undefined) throw Error('יש להזין זמן לפחות לצד אחד');
+  if(['row-500','ski-500','run-1km','shuttle'].includes(ex.id)&&out.seconds===0) throw Error('יש להזין זמן ביצוע גדול מאפס');
+  if(ex.id==='amrap') {
+    out.reps ??= 0;
+    if(out.protocol==='board') out.composition={...protocol,repetitions:[5,10,15]};
+    if(out.protocol==='modified'){
+      out.composition=String(input.composition??'').trim().slice(0,240);
+      if(!out.composition) throw Error('יש לתאר את הרכב הסבב');
+    }
+  }
+  if(out.body!==undefined) out.percent=100*out.load/out.body;
+  return out;
+}
+const inRange=(n,a,b=a)=>n>=a-1e-8 && n<=b+1e-8;
+function classify(ex,v) {
+  const {id,domain}=ex;
+  let matches=[], below=false;
+  const n=v.reps, s=v.seconds;
+  const {variant:x,unbroken:u}=v;
+  const range=(value,criteria)=>criteria.map(([a,b])=>inRange(value,a,b));
+  const pending=reason=>({level:'pending',reason});
+  if(domain==='Strength'){
+    if(v.percent===undefined) return pending('חסר משקל הגוף ביום הביצוע');
+    matches=ex.criteria.map(c=>{
+      const parts=c.match(/(\d+)(?:-(\d+))? (reps?|m) @ (\d+)(?:(-)(\d+)|(\+))?%/);
+      if(!parts) return false;
+      const [,a,b,unit,p,,q,plus]=parts;
+      return inRange(unit==='m'?v.distance:n,+a,+(b||a))&&inRange(v.percent,+p,plus?Infinity:+(q||p));
+    });
+    const d=ex.criteria[0].match(/^(\d+) (reps?|m) @ (\d+)%/);
+    below=!!d&&(d[2]==='m'?v.distance:n)===+d[1]&&v.percent<+d[3];
+  } else switch(id) {
+    case 'pull-up':
+      if(x==='hang') return pending('בדרישת D לתלייה לא צוינה יחידת מידה');
+      matches=[false,x==='band'&&inRange(n,1,3),x==='strict'&&inRange(n,3,8),x==='weighted'&&inRange(n,1,3)&&inRange(v.extra,10,20)];
+      break;
+    case 'push-up':matches=[x==='incline'&&n===10,x==='floor'&&v.strict&&n===10,x==='floor'&&v.strict&&inRange(n,20,25),(x==='single'||x==='weighted'&&v.extra>0)&&inRange(n,5,10)];below=x==='incline'&&n<10;break;
+    case 'toes-to-bar':matches=[x==='knees'&&n===10,x==='toes'&&inRange(n,3,5),x==='toes'&&u&&n===10,x==='toes'&&u&&inRange(n,15,20)];below=x==='knees'&&n<10;break;
+    case 'dips':{
+      const proper=['bar','rings'].includes(v.apparatus);
+      matches=[x==='box'&&n===10,x==='assisted'&&proper&&v.aid!=='other'&&inRange(n,5,10),x==='strict'&&proper&&inRange(n,5,10),x==='weighted'&&proper&&v.extra>0&&n>0];below=x==='box'&&n<10;break;
+    }
+    case 'double-unders':matches=[x==='single'&&n===20,x==='double'&&n===10,x==='double'&&u&&n===30,x==='double'&&u&&inRange(n,50,100)];below=x==='single'&&n<20;break;
+    case 'l-sit':matches=range(s,[[5,10],[15,20],[30,40],[45,60]]);below=s<5;break;
+    case 'row-500':case 'ski-500':case 'run-1km':case 'shuttle':{
+      const [d,c,b,a]={'row-500':[150,130,110,110],'ski-500':[160,140,120,120],'run-1km':[420,360,300,270],shuttle:[30,25,20,20]}[id];
+      matches=[s>d,inRange(s,c,d),inRange(s,b,c),s<a];break;
+    }
+    case 'airbike':matches=[v.calories<10,inRange(v.calories,10,15),inRange(v.calories,15,20),inRange(v.calories,20,30)];break;
+    case 'burpees':matches=range(n,[[10],[12,15],[15,18],[20,Infinity]]);below=n<10;break;
+    case 'amrap':return pending('בכותרת המקור 20- AMRAP לא צוינה יחידת זמן');
+    case 'plank':matches=range(s,[[45],[90],[120,180],[240,300]]);below=s<45;break;
+    case 'hollow':case 'arch':matches=range(s,[[10,15],[20,30],[40,60],[60,90]]);below=s<10;break;
+    case 'side-plank':matches=range(s,[[20,30],[45],[60,90],[120,180]]);below=s<20;break;
+    case 'rdl-balance':{
+      if(v.left===undefined||v.right===undefined) return pending('נדרש ערך לכל רגל');
+      const min=Math.min(v.left,v.right);
+      matches=[min===10,inRange(min,20,30),min===45,min===60&&v.closed];
+      below=min<10;break;
+    }
+    case 'tempo-squat': matches=['light','moderate','challenging','heavy'].map((q,i)=>n===5&&v.tempo&&v.quality===q&&(i!==3||v.perfect));below=n<5&&v.tempo&&v.quality==='light';break;
+    case 'tempo-pushup':matches=range(n,[[5],[10],[15,20],[25,30]]).map((m,i)=>m&&v.tempo&&((i!==0&&i!==3)||v.strict));below=n<5&&v.tempo&&v.strict;break;
+  }
+  const levels=letters.filter((_,i)=>matches[i]);
+  if(levels.length===1) return {level:levels[0],reason:''};
+  if(levels.length>1) return pending('התוצאה נמצאת בגבול המשותף לרמות '+levels.join(' / '));
+  if(below) return {level:'below',reason:'הערך נמוך מדרישת D בביצוע בר־השוואה'};
+  return pending('הערך או אופן הביצוע מחוץ לקריטריונים המודפסים');
+}
+function compare(ex,measurement) {
+  const v=measurement.values;
+  const first={key:'',value:null,unit:'',dir:1};
+  if(ex.domain==='Strength'){
+    if(ex.id==='farmer-carry') return {...first,key:'distance:'+v.distance,value:v.load,unit:'ק״ג לכל יד'};
+    return {...first,key:'reps:'+v.reps,value:v.load,unit:'ק״ג'};
+  }
+  if(ex.id==='amrap') return v.protocol==='board'&&v.window?{...first,key:'board:'+v.window,value:v.rounds*30+v.reps,unit:'חזרות'}:first;
+  if(ex.id==='rdl-balance') return v.left!==undefined&&v.right!==undefined?{...first,key:'rdl:'+v.closed,value:Math.min(v.left,v.right),unit:'שניות'}:first;
+  if(ex.id==='tempo-squat') return v.load===undefined?first:{...first,key:JSON.stringify([v.reps,v.tempo,v.perfect]),value:v.load,unit:'ק״ג'};
+  if(v.seconds!==undefined) return {key:JSON.stringify([v.variant,v.side]),value:v.seconds,unit:'שניות',dir:ex.domain==='Engine'?-1:1};
+  if(v.calories!==undefined) return {...first,value:v.calories,unit:'קל׳'};
+  if(v.variant==='other'||v.aid==='other'||(v.variant==='assisted'&&v.assistance===undefined)||(v.variant==='incline'&&v.height===undefined)||v.reps===undefined) return first;
+  return {...first,key:JSON.stringify([v.variant,v.extra,v.aid,v.assistance,v.apparatus,v.height,v.tempo,v.strict,v.unbroken]),value:v.reps,unit:'חזרות'};
+}
+function difference(ex,before,after) {
+  if(!before||!after) return null;
+  const a=compare(ex,before),b=compare(ex,after);
+  if(a.key!==b.key||a.value===null||b.value===null) return null;
+  return {change:Math.round((b.value-a.value)*a.dir*100)/100,unit:a.unit};
+}
+function bestRaw(ex,rows,reference=rows.at(-1)) {
+  if(!reference) return null;
+  const variant=compare(ex,reference);
+  if(variant.value===null) return null;
+  return rows.reduce((best,m)=>{
+    const c=compare(ex,m);
+    return c.value!==null&&c.key===variant.key&&(!best||c.value*c.dir>=compare(ex,best).value*c.dir)?m:best;
+  },null);
+}
+const effective = m => m.decision?.level ?? m.level;
+function details(ex,rows,range, today=localDay()) {
+  const past=rows.filter(m=>m.date<range.start);
+  const period=rows.filter(m=>m.date>=range.start&&m.date<=range.end);
+  const firstGraded=period.find(m=>score(effective(m)));
+  const highest=items=>items.reduce((max,m)=>Math.max(max,score(effective(m))),0);
+  const base=highest(past)||(firstGraded?score(effective(firstGraded)):0);
+  const latest=period.at(-1);
+  const comparablePast=latest?bestRaw(ex,past,latest):null;
+  const firstComparable=latest?period.find(m=>difference(ex,m,latest)!==null):null;
+  return {first:rows[0],lastBefore:past.at(-1),bestBefore:bestRaw(ex,past),latest,best:bestRaw(ex,period),current:rows.filter(m=>m.date<=today).at(-1),period,
+    change:difference(ex,comparablePast??firstComparable,latest),steps:Math.max(0,highest(period)-base)};
+}
+function candidateReport(catalog,people,measurements,range,filter={}) {
+  const exercises=catalog.filter(ex=>(!filter.domain||ex.domain===filter.domain)&&(!filter.exercise||ex.id===filter.exercise));
+  const grouped=new Map();
+  for(const m of measurements){
+    const key=m.owner+'/'+m.exercise;
+    if(!grouped.has(key)) grouped.set(key,[]);
+    grouped.get(key).push(m);
+  }
+  const list=people.map(person=>{
+    const all=exercises.map(ex=>details(ex,grouped.get(person.id+'/'+ex.id)??[],range));
+    return { ...person, up:all.filter(d=>d.steps>0).length, steps:all.reduce((a,d)=>a+d.steps,0), measured:all.filter(d=>d.period.length).length,
+      pending:all.reduce((a,d)=>a+d.period.filter(m=>effective(m)==='pending').length,0),
+      hasMeasurements:all.some(d=>d.first) };
+  }).sort((a,b)=>b.up-a.up||b.steps-a.steps||a.name.localeCompare(b.name,'he'));
+  let previous,place=0;
+  return list.map((p,i)=>{
+    if(!previous||previous.up!==p.up||previous.steps!==p.steps) place=i+1;
+    previous=p;
+    return {...p,place};
+  });
+}
+
+
+const fixture=[
+  ['נועה לוין','noa-demo',[
+    ['back-squat',-40,{reps:5,load:42,body:70}],['back-squat',-2,{reps:3,load:70,body:70},'הגעתי למשקל גוף'],
+    ['run-1km',-39,{seconds:'5:55'}],['run-1km',-4,{seconds:'5:10'}],['run-1km',-1,{seconds:'4:45'},'שיא אישי בריצה'],
+    ['double-unders',-37,{variant:'single',reps:20,unbroken:true}],['double-unders',-3,{variant:'double',reps:10}],
+    ['plank',-35,{seconds:'0:45'}],['plank',-2,{seconds:'1:30'}],
+    ['pull-up',-29,{variant:'band',aid:'medium',reps:2}],['airbike',-6,{calories:14}],
+    ['deadlift',-15,{reps:5,load:52.5,body:70}],['hollow',-10,{seconds:'0:25'}],
+    ['farmer-carry',-7,{distance:20,load:17.5,body:70}]
+  ]],
+  ['עידו ברק','ido-demo',[
+    ['front-squat',-32,{reps:3,load:64,body:80}],['front-squat',-2,{reps:1,load:80,body:80}],
+    ['bench-press',-35,{reps:3,load:64,body:80}],['bench-press',-1,{reps:1,load:76,body:80}]
+  ]],
+  ['מאיה רז','maya-demo',[
+    ['row-500',-80,{seconds:'2:38'}],['row-500',-1,{seconds:'1:57'}],['pull-up',-4,{variant:'hang',seconds:'0:16'}]
+  ]],
+  ['דניאל גפן','daniel-demo',[]]
+];
+
+const previewCatalog=[
+  {
+    "id": "back-squat",
+    "domain": "Strength",
+    "en": "Back Squat",
+    "he": "סקוואט אחורי",
+    "criteria": [
+      "5 reps @ 60% bodyweight",
+      "3 reps @ 100% bodyweight",
+      "1 rep @ 120-130% bodyweight",
+      "1 rep @ 150-175% bodyweight"
+    ]
+  },
+  {
+    "id": "front-squat",
+    "domain": "Strength",
+    "en": "Front Squat",
+    "he": "סקוואט קדמי",
+    "criteria": [
+      "5 reps @ 50% bodyweight",
+      "3 reps @ 80% bodyweight",
+      "1 rep @ 100% bodyweight",
+      "1 rep @ 125-150% bodyweight"
+    ]
+  },
+  {
+    "id": "deadlift",
+    "domain": "Strength",
+    "en": "Deadlift",
+    "he": "דדליפט",
+    "criteria": [
+      "5 reps @ 75% bodyweight",
+      "3 reps @ 125% bodyweight",
+      "1 rep @ 150-170% bodyweight",
+      "1 rep @ 200-230% bodyweight"
+    ]
+  },
+  {
+    "id": "bench-press",
+    "domain": "Strength",
+    "en": "Bench Press",
+    "he": "לחיצת חזה",
+    "criteria": [
+      "5 reps @ 50% bodyweight",
+      "3 reps @ 80% bodyweight",
+      "1 rep @ 90-100% bodyweight",
+      "1 rep @ 120-140% bodyweight"
+    ]
+  },
+  {
+    "id": "overhead-press",
+    "domain": "Strength",
+    "en": "Overhead Press",
+    "he": "לחיצת כתפיים",
+    "criteria": [
+      "5 reps @ 30% bodyweight",
+      "3 reps @ 50% bodyweight",
+      "1 rep @ 60-70% bodyweight",
+      "1 rep @ 75-100% bodyweight"
+    ]
+  },
+  {
+    "id": "barbell-row",
+    "domain": "Strength",
+    "en": "Barbell Row",
+    "he": "חתירה עם מוט",
+    "criteria": [
+      "5 reps @ 40% bodyweight",
+      "3 reps @ 60% bodyweight",
+      "1 rep @ 80% bodyweight",
+      "1 rep @ 100%+ bodyweight"
+    ]
+  },
+  {
+    "id": "hip-thrust",
+    "domain": "Strength",
+    "en": "Hip Thrust",
+    "he": "היפ תראסט",
+    "criteria": [
+      "5 reps @ 60% bodyweight",
+      "5 reps @ 100% bodyweight",
+      "1 rep @ 150% bodyweight",
+      "1 rep @ 200-250% bodyweight"
+    ]
+  },
+  {
+    "id": "farmer-carry",
+    "domain": "Strength",
+    "en": "Farmer Carry (each hand)",
+    "he": "הליכת חקלאי",
+    "criteria": [
+      "20 m @ 25% bodyweight",
+      "20 m @ 50% bodyweight",
+      "40 m @ 50% bodyweight",
+      "60-100 m @ 75% bodyweight"
+    ]
+  },
+  {
+    "id": "pull-up",
+    "domain": "Skill",
+    "en": "Pull-Up",
+    "he": "מתח",
+    "criteria": [
+      "10-20 dead hang",
+      "1-3 pull-ups with band",
+      "3-8 strict pull-ups",
+      "1-3 weighted pull-ups (+10-20 kg)"
+    ]
+  },
+  {
+    "id": "push-up",
+    "domain": "Skill",
+    "en": "Push-Up",
+    "he": "שכיבות סמיכה",
+    "criteria": [
+      "10 incline push-ups",
+      "10 strict on floor",
+      "20-25 strict",
+      "5-10 weighted/single-leg push-ups"
+    ]
+  },
+  {
+    "id": "toes-to-bar",
+    "domain": "Skill",
+    "en": "Toes to Bar",
+    "he": "בהונות למוט",
+    "criteria": [
+      "10 knee raises",
+      "3-5 toes to bar",
+      "10 unbroken toes to bar",
+      "15-20 unbroken toes to bar"
+    ]
+  },
+  {
+    "id": "dips",
+    "domain": "Skill",
+    "en": "Dips (Bars/Rings)",
+    "he": "מקבילים",
+    "criteria": [
+      "10 box dips",
+      "5-10 assisted dips (machine/band/foot)",
+      "5-10 strict bar or ring dips",
+      "Weighted dips"
+    ]
+  },
+  {
+    "id": "double-unders",
+    "domain": "Skill",
+    "en": "Double Unders",
+    "he": "דילוגים בחבל",
+    "criteria": [
+      "20 single unders",
+      "10 double unders",
+      "30 unbroken double unders",
+      "50-100 unbroken double unders"
+    ]
+  },
+  {
+    "id": "l-sit",
+    "domain": "Skill",
+    "en": "L-Sit Hold",
+    "he": "החזקת L-Sit",
+    "criteria": [
+      "5-10 s",
+      "15-20 s",
+      "30-40 s",
+      "45-60 s"
+    ]
+  },
+  {
+    "id": "row-500",
+    "domain": "Engine",
+    "en": "Row 500 m",
+    "he": "חתירה 500 מ׳",
+    "criteria": [
+      "Slower than 2:30",
+      "2:10-2:30",
+      "1:50-2:10",
+      "Faster than 1:50"
+    ]
+  },
+  {
+    "id": "ski-500",
+    "domain": "Engine",
+    "en": "SkiErg 500 m",
+    "he": "סקי 500 מ׳",
+    "criteria": [
+      "Slower than 2:40",
+      "2:20-2:40",
+      "2:00-2:20",
+      "Faster than 2:00"
+    ]
+  },
+  {
+    "id": "run-1km",
+    "domain": "Engine",
+    "en": "Run 1 km",
+    "he": "ריצת קילומטר",
+    "criteria": [
+      "Slower than 7:00",
+      "6:00-7:00",
+      "5:00-6:00",
+      "Faster than 4:30"
+    ]
+  },
+  {
+    "id": "airbike",
+    "domain": "Engine",
+    "en": "AirBike - 1 min",
+    "he": "איירבייק — דקה",
+    "criteria": [
+      "Under 10 calories",
+      "10-15 calories",
+      "15-20 calories",
+      "20-30 calories"
+    ]
+  },
+  {
+    "id": "burpees",
+    "domain": "Engine",
+    "en": "Burpees - 1 min",
+    "he": "בורפיז — דקה",
+    "criteria": [
+      "10 reps",
+      "12-15 reps",
+      "15-18 reps",
+      "20-22+ reps"
+    ]
+  },
+  {
+    "id": "shuttle",
+    "domain": "Engine",
+    "en": "Shuttle Run 10x10 m",
+    "he": "ריצת שאטלים 10×10",
+    "criteria": [
+      "Slower than 30 s",
+      "25-30 s",
+      "20-25 s",
+      "Faster than 20 s"
+    ]
+  },
+  {
+    "id": "amrap",
+    "domain": "Engine",
+    "en": "20- AMRAP / 5- Pull Ups / 10- Push UPS / 15- Air Squats",
+    "he": "אימון AMRAP",
+    "criteria": [
+      "3-5 rounds",
+      "6-8 rounds",
+      "9-12 rounds",
+      "13-17 rounds"
+    ]
+  },
+  {
+    "id": "plank",
+    "domain": "Control",
+    "en": "Plank",
+    "he": "פלאנק",
+    "criteria": [
+      "45 s",
+      "1:30",
+      "2-3 min",
+      "4-5 min"
+    ]
+  },
+  {
+    "id": "hollow",
+    "domain": "Control",
+    "en": "Hollow Hold",
+    "he": "החזקת הולו",
+    "criteria": [
+      "10-15 s",
+      "20-30 s",
+      "40-60 s",
+      "60-90 s"
+    ]
+  },
+  {
+    "id": "arch",
+    "domain": "Control",
+    "en": "Arch Hold",
+    "he": "החזקת קשת",
+    "criteria": [
+      "10-15 s",
+      "20-30 s",
+      "40-60 s",
+      "60-90 s"
+    ]
+  },
+  {
+    "id": "side-plank",
+    "domain": "Control",
+    "en": "Side Plank",
+    "he": "פלאנק צידי",
+    "criteria": [
+      "20-30 s",
+      "45 s",
+      "60-90 s",
+      "2-3 min"
+    ]
+  },
+  {
+    "id": "rdl-balance",
+    "domain": "Control",
+    "en": "Single-Leg RDL Balance",
+    "he": "שיווי משקל על רגל אחת",
+    "criteria": [
+      "10 s each leg",
+      "20-30 s each leg",
+      "45 s each leg",
+      "60 s each leg with eyes closed"
+    ]
+  },
+  {
+    "id": "tempo-squat",
+    "domain": "Control",
+    "en": "Tempo Squat (31x1)",
+    "he": "סקוואט טמפו",
+    "criteria": [
+      "5 controlled reps, light load",
+      "5 reps moderate load",
+      "5 reps, challenging load (can still keep tempo)",
+      "5 reps, heavy load with perfect tempo"
+    ]
+  },
+  {
+    "id": "tempo-pushup",
+    "domain": "Control",
+    "en": "Tempo Push-Up (31x1)",
+    "he": "שכיבות סמיכה בטמפו",
+    "criteria": [
+      "5 good reps",
+      "10 reps",
+      "15-20 reps",
+      "25-30 strict tempo push-ups"
+    ]
+  }
+]
+;
+// Isolated browser-only state for the downloadable demonstration.
+const previewPeople=[{id:'demo-admin',name:'מנהל המכון',username:'apex-admin',email:'manager@example.invalid',role:'admin',setup:true},
+  ...fixture.map(([name,username],i)=>({id:'demo-'+i,name,username,email:username+'@example.invalid',role:'member',setup:true}))];
+const demoDay=offset=>new Date(Date.parse(localDay()+'T12:00:00Z')+offset*86400000).toISOString().slice(0,10);
+const previewRows=fixture.flatMap(([, , rows],i)=>rows.map(([exercise,offset,raw,milestone])=>{
+  const ex=previewCatalog.find(e=>e.id===exercise), values=validate(ex,raw);
+  return {id:crypto.randomUUID(),owner:'demo-'+i,exercise,date:demoDay(offset),created:new Date().toISOString(),values,notes:'',milestone,revision:0,decision:null,...classify(ex,values)};
+}));
+const previewChoices=new Map(),previewChoiceHistory=new Map(),previewAudits=new Map();
+const previewDate=()=>new Date().toISOString();
+let previewUser=previewPeople[1];
+function previewSorted(rows){return [...rows].sort((a,b)=>a.date.localeCompare(b.date)||a.created.localeCompare(b.created)||a.id.localeCompare(b.id))}
+async function api(action,input={}){
+  let target=previewRows.find(m=>m.id===input.id), person=previewPeople.find(p=>p.id===input.owner);
+  const own=previewSorted(previewRows.filter(r=>r.owner===previewUser?.id));
+  const ex=previewCatalog.find(e=>e.id===(target?.exercise??input.exercise));
+  const audit=id=>{
+    if(!previewAudits.has(id)) previewAudits.set(id,{history:[],decisions:[]});
+    return previewAudits.get(id);
+  };
+  switch(action){
+    case 'session':return {user:previewUser,demo:true};
+    case 'login':case 'recover':case 'register':case 'reset':throw Error('בתצוגה המקומית אפשר להיכנס באמצעות כפתורי ההדגמה');
+    case 'demo':previewUser=previewPeople[input.role==='admin'?0:1];return {user:previewUser};
+    case 'logout':previewUser=null;return {ok:true};
+    case 'profile':
+      if(input.name!==undefined) previewUser.name=input.name.trim();
+      if(input.body!==undefined) previewUser.body=input.body;
+      if(input.setup) previewUser.setup=true;
+      return {user:previewUser};
+    case 'list':return {rows:own};
+    case 'create':case 'edit':{
+      if(action==='create'&&target) return {id:target.id};
+      if(!input.date||input.date>localDay()) throw Error('יש לבחור תאריך ביצוע עד היום');
+      const values=validate(ex,input.values);
+      if(target) audit(target.id).history.unshift({changed_at:previewDate(),editor_name:previewUser.name,snapshot:structuredClone(target)});
+      else{target={id:input.id,owner:previewUser.id,exercise:ex.id,created:previewDate(),revision:-1};previewRows.push(target)}
+      Object.assign(target,{date:input.date,values,notes:input.notes,milestone:input.milestone,revision:target.revision+1,decision:null,...classify(ex,values)});
+      return {id:target.id};
+    }
+    case 'audit':return audit(input.id);
+    case 'decide':
+      if(!input.level||input.reason.trim().length<3) throw Error('יש לבחור רמה ולכתוב נימוק');
+      target.decision={level:input.level,reason:input.reason,date:previewDate(),criterion:ex.criteria[letters.indexOf(input.level)]};
+      audit(target.id).decisions.unshift({...target.decision,changed_at:target.decision.date,editor_name:previewUser.name});return {ok:true};
+    case 'report':{
+      const range=periodRange(input.period);
+      const choice=previewChoices.get(input.period);
+      if(choice) choice.corrected=choice.evidence.some(e=>previewRows.find(m=>m.id===e.id)?.revision!==e.revision);
+      return {range,choice,history:previewChoiceHistory.get(input.period)??[],
+        candidates:candidateReport(previewCatalog,previewPeople.slice(1).map(({id,name})=>({id,name})),previewSorted(previewRows),range,input)};
+    }
+    case 'member':return {person,rows:previewSorted(previewRows.filter(r=>r.owner===person.id)),range:periodRange(input.period)};
+    case 'choose':{
+      if(input.reason.trim().length<3) throw Error('יש לכתוב נימוק לבחירה');
+      const old=previewChoices.get(input.period);
+      if(old) previewChoiceHistory.set(input.period,[old,...(previewChoiceHistory.get(input.period)??[])]);
+      previewChoices.set(input.period,{name:person.name,owner:person.id,reason:input.reason,evidence:input.evidence.map(id=>({id,revision:previewRows.find(r=>r.id===id).revision})),changed_at:previewDate()});
+      return {ok:true};
+    }
+    case 'invite':return {url:null};
+    case 'invite-rotate':throw Error('קישור הזמנה עובד באפליקציה המחוברת לשרת');
+    default:throw Error('הפעולה אינה זמינה בתצוגה');
+  }
+}
+
+
+
+const app=document.querySelector('#app');
+const modal=document.querySelector('#modal');
+const notices=document.querySelector('#notices');
+const url=new URL(location.href);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const paths={
+  home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>',
+  chart:'<path d="M3 3v18h18M7 14l4-4 4 2 5-6M16 6h4v4"/>',
+  list:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/>',
+  grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+  calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/>',
+  strength:'<path d="m6.5 17.5 11-11m-3-3 6 6M17 2l5 5M3.5 14.5l6 6M2 17l5 5"/>',
+  skill:'<path d="m12 2 1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8zm7 12 1 3 3 1-3 1-1 3-1-3-3-1 3-1zM4 14v6m-3-3h6"/>',
+  engine:'<path d="m13 2-9 12h7l-1 8 10-12h-7z"/>',
+  control:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/>',
+  arrow:'<path d="m14 6-6 6 6 6M8 12h13"/>',
+  back:'<path d="m10 6 6 6-6 6m6-6H3"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  trophy:'<path d="M8 21h8m-4-5v5M7 4h10v6a5 5 0 0 1-10 0zm0 2H3v2a4 4 0 0 0 4 4m10-6h4v2a4 4 0 0 1-4 4"/>',
+  search:'<circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/>',
+  person:'<circle cx="12" cy="8" r="3"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/>',
+  logout:'<path d="M10 4H4v16h6m4-13 5 5-5 5m5-5H8"/>',
+  x:'<path d="m6 6 12 12M18 6 6 18"/>',
+  check:'<path d="m5 12 4 4L19 6"/>',
+  lock:'<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>',
+  link:'<path d="m9 15 6-6m-7 8-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2-2 1-1a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" transform="translate(1 0)"/>'
+};
+const icon=(name,size=22)=>'<svg class="icon" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+paths[name]+'</svg>';
+const tones={Strength:'strength',Skill:'skill',Engine:'engine',Control:'control'};
+const logo=()=>'<span class="logo" dir="ltr"><span class="logo-mark"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23cefa56%22%2F%3E%3Cpath%20d%3D%22M12%2049l16-34h10l15%2034H41l-8-21-5%2012h8l3%209z%22%20fill%3D%22%23171d1a%22%2F%3E%3C%2Fsvg%3E%0D%0A" width="36" height="36" alt=""></span><span><b>APEX<span>.</span></b><small>PROGRESS</small></span></span>';
+const badge=m=>{const v=effective(m);return '<span class="badge '+(letters.includes(v)?'level l-'+v.toLowerCase():'muted')+'" '+(letters.includes(v)?'dir="ltr"':'')+'>'+esc(levelLabels[v]??v)+'</span>'};
+const fmt=(d,options={day:'numeric',month:'short',year:'numeric'})=>d?new Intl.DateTimeFormat('he-IL',{...options,timeZone:'Asia/Jerusalem'}).format(new Date(d.length===10?d+'T12:00:00Z':d)):'—';
+const lit=s=>'<bdi dir="ltr">'+esc(s)+'</bdi>';
+const rangeText=r=>fmt(r.start)+' — '+fmt(r.end);
+const longName=e=>e.id==='amrap'?'20- AMRAP':e.en;
+const exIcon=(ex)=>'<span class="exercise-icon '+tones[ex.domain]+'">'+icon(tones[ex.domain],20)+'</span>';
+const placeholder=(title,body,action='')=>'<div class="empty"><span class="empty-icon">'+icon('chart',25)+'</span><strong>'+title+'</strong><p>'+body+'</p>'+action+'</div>';
+const action=(name,label,ic='',cls='btn',data={})=>'<button type="button" class="'+cls+'" data-act="'+name+'" '+Object.entries(data).map(([k,v])=>'data-'+k+'="'+esc(v)+'"').join(' ')+ '>'+(ic?icon(ic,19):'')+label+'</button>';
+const state={ user:null,demo:false,catalog:[],rows:[],page:'home',mode:url.searchParams.has('reset')?'reset':url.searchParams.has('invite')?'register':'login',search:'',domain:'',from:'',to:'', drafts:[],when:localDay(),period:localDay().slice(0,7),report:null,reportFilter:{},detailFilter:{},member:null,authNotice:'',saving:false };
+const exBy=id=>state.catalog.find(e=>e.id===id);
+const own=id=>state.rows.filter(m=>m.exercise===id);
+const via=(ex,v)=>fields(ex,v).find(f=>f.key==='variant')?.options[v.variant];
+function value(ex,m) {
+  if(!m) return '—';
+  const v=m.values, txt=[];
+  if(v.variant) txt.push(esc(via(ex,v)??v.variant));
+  if(v.rounds!==undefined) txt.push(lit(v.rounds)+' סבבים'+(v.reps?' + '+lit(v.reps)+' חזרות':''));
+  else if(v.reps!==undefined) txt.push(lit(v.reps)+' חזרות');
+  if(v.apparatus) txt.push(esc(fields(ex,v).find(f=>f.key==='apparatus')?.options[v.apparatus]??v.apparatus));
+  if(v.seconds!==undefined) txt.push(lit(clock(v.seconds)));
+  if(v.left!==undefined) txt.push('שמאל '+lit(clock(v.left)));
+  if(v.right!==undefined) txt.push('ימין '+lit(clock(v.right)));
+  if(v.distance!==undefined) txt.push(lit(v.distance)+' מ׳');
+  if(v.load!==undefined) txt.push(lit(v.load)+' ק״ג'+(ex.id==='farmer-carry'?' לכל יד':''));
+  if(v.percent!==undefined) txt.push(lit(Number(v.percent.toFixed(2))+'%')+' ממשקל גוף');
+  if(v.extra!==undefined) txt.push(lit('+'+v.extra)+' ק״ג');
+  if(v.aid) txt.push(esc(fields(ex,v).find(f=>f.key==='aid')?.options[v.aid]??v.aid));
+  if(v.assistance!==undefined) txt.push(lit(v.assistance)+' ק״ג סיוע');
+  if(v.height!==undefined) txt.push(lit(v.height)+' ס״מ שיפוע');
+  if(v.calories!==undefined) txt.push(lit(v.calories)+' קל׳');
+  if(v.tempo) txt.push('קצב '+lit('31x1'));
+  if(v.quality) txt.push(esc(fields(ex,v).find(f=>f.key==='quality')?.options[v.quality]??v.quality));
+  if(v.u||v.unbroken) txt.push('ברצף');
+  if(v.strict) txt.push('טכניקה מלאה');
+  if(v.perfect) txt.push('ביצוע מדויק');
+  if(v.closed) txt.push('עיניים עצומות');
+  if(v.window!==undefined) txt.push(lit(clock(v.window)));
+  if(v.protocol==='modified') txt.push(esc(v.composition));
+  if(v.protocol==='board') txt.push('5 מתח · 10 שכיבות סמיכה · 15 סקוואט');
+  return txt.join(' <span class="dot">·</span> ');
+}
+let noticeTimer;
+function toast(message,bad=false){
+  notices.innerHTML='<div class="toast '+(bad?'danger':'')+'">'+icon(bad?'x':'check',19)+esc(message)+'</div>';
+  clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>notices.replaceChildren(),4600);
+}
+function showDialog(content){
+  modal.innerHTML=content;
+  if(!modal.open) modal.showModal();
+}
+const dialogHead=title=>'<header class="dialog-head"><h2 id="dialog-title">'+title+'</h2>'+action('close','<span class="sr-only">סגירה</span>','x','icon-btn')+'</header>';
+const architecture=()=>'<div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="plate"><div class="plate-inner"><span dir="ltr">APEX</span><i></i><small dir="ltr">PROGRESS</small></div></div><div class="plate-shadow"></div></div>';
+function auth(){
+  const m=state.mode;
+  const header={login:'כיף לראות אותך',register:'מצטרפים ל־APEX',recover:'איפוס סיסמה',reset:'סיסמה חדשה'}[m];
+  const desc={login:'כאן מתחיל האימון הבא שלך, עם ההתקדמות שכבר עשית.',register:'מנהל המכון יכול לראות את המדידות שלך. שאר חברי הקהילה רואים רק את המדידות שלהם.',recover:'נשלח קישור לאימייל שבחשבון שלך.',reset:'בחרו סיסמה עם 10 תווים לפחות.'}[m];
+  const input=(key,label,type='text',auto='off')=>'<label>'+label+'<input name="'+key+'" type="'+type+'" autocomplete="'+auto+'" '+(key==='password'&&m!=='login'?'minlength="10"':'')+' maxlength="'+(key==='email'?254:key==='password'?128:80)+'" required></label>';
+  return '<main class="auth"><section class="auth-panel">'+logo()+'<div class="auth-form"><h1>'+header+'</h1><p class="lead">'+desc+'</p>'+(state.authNotice?'<p class="info-banner">'+esc(state.authNotice)+'</p>':'')+
+    '<form data-form="auth"><div class="form-error" role="alert"></div>'+
+    (m==='register'?input('name','שם לתצוגה','text','name'):'')+
+    (m==='login'||m==='register'?input('username','שם משתמש','text','username'):'')+
+    (m==='recover'||m==='register'?input('email','אימייל לשחזור','email','email'):'')+
+    (m!=='recover'?input('password','סיסמה','password',m==='login'?'current-password':'new-password'):'')+
+    '<button class="btn primary">'+({login:'כניסה',register:'יצירת חשבון',recover:'שליחת קישור',reset:'שמירת סיסמה'}[m])+icon('arrow',19)+'</button></form>'+
+    (m==='login'?action('auth-recover','שכחתי סיסמה','','text-btn')+'<p class="quiet">לפתיחת חשבון יש להשתמש בקישור ממנהל המכון.</p>':action('auth-login','חזרה לכניסה','back','text-btn'))+
+    (state.demo?'<div class="demo-actions">'+action('demo','תצוגת מתאמן','person','btn secondary',{role:'member'})+action('demo','תצוגת מנהל','chart','btn secondary',{role:'admin'})+'</div>':'')+
+    '</div><p class="auth-foot">'+icon('lock',15)+' יומן האימונים הפרטי של מועדון APEX</p></section><aside class="auth-art">'+architecture()+'<p dir="ltr">TRACK THE WORK.<br><strong>SEE THE PROGRESS.</strong></p></aside></main>';
+}
+const memberNav=[['home','בית','home'],['exercises','תרגילים','grid'],['history','יומן מדידות','list']];
+const adminNav=[['report','דוח התקדמות','chart'],['invite','הזמנות','link']];
+function shell(content){
+  const admin=state.user.role==='admin', nav=admin?adminNav:memberNav;
+  const items=mobile=>nav.map(([p,label,i])=>action('page',label, i,'nav-link '+(state.page===p||state.page==='exercise'&&p==='exercises'||state.page==='member'&&p==='report'?'active':''),{page:p})).join('');
+  const initials=state.user.name.trim().split(/\s+/).slice(0,2).map(n=>n[0]).join('');
+  return '<div class="shell"><aside class="sidebar">'+logo()+'<nav aria-label="ניווט ראשי">'+items(false)+
+    (admin?'':action('page','הזנת תוצאה','plus','btn primary side-cta',{page:'entry'}))+
+    '</nav><div class="sidebar-bottom">'+action('page','הפרופיל שלי','person','nav-link '+(state.page==='profile'?'active':''),{page:'profile'})+action('logout','יציאה','logout','nav-link')+
+    '<div class="brand-foot" dir="ltr">APEX WORKOUT CLUB</div></div></aside><div class="workspace"><header class="topbar"><div class="top-left">'+
+    '<div class="desktop-context"><span class="status-dot"></span>'+(admin?'ממשק מנהל המכון':'יומן האימונים שלי')+'</div><div class="mobile-brand">'+logo()+'</div></div><div class="top-actions">'+
+    (state.demo?action('demo',admin?'הדגמת מתאמן':'הדגמת מנהל','','preview-label',{role:admin?'member':'admin'}):'')+'<span class="date-chip">'+icon('calendar',17)+fmt(localDay(),{day:'numeric',month:'long'})+'</span>'+
+    '<button type="button" class="avatar" aria-label="הפרופיל שלי" data-act="page" data-page="profile">'+esc(initials)+'</button></div></header>'+
+    '<main class="main" id="content">'+content+'</main></div><nav class="mobile-nav" aria-label="ניווט תחתון">'+items(true)+
+    (admin?action('page','פרופיל','person','nav-link',{page:'profile'}):action('page','הזנה','plus','nav-link mobile-cta '+(state.page==='entry'?'active':''),{page:'entry'}))+'</nav></div>';
+}
+const heading=(title,sub='',right='')=>'<header class="page-heading"><div><h1>'+title+'</h1>'+(sub?'<p>'+sub+'</p>':'')+'</div>'+right+'</header>';
+function rowCard(m,{admin=false,compact=false}={}){
+  const e=exBy(m.exercise);
+  return '<article class="measurement '+(compact?'compact':'')+'">'+exIcon(e)+'<div class="measurement-main"><strong>'+esc(e.he)+'</strong><span>'+value(e,m)+'</span>'+(m.notes&&!compact?'<small>'+esc(m.notes)+'</small>':'')+(m.milestone?'<small class="milestone">★ '+esc(m.milestone)+'</small>':'')+
+    (!compact&&m.reason?'<small>'+esc(m.reason)+'</small>':'')+(m.decision&&!compact?'<small>הכרעת מנהל · '+esc(m.decision.reason)+' · '+fmt(m.decision.date)+'</small>':'')+'</div><div class="measurement-meta">'+badge(m)+'<time>'+fmt(m.date)+'</time></div>'+
+    (compact?action('exercise','<span class="sr-only">פתיחת תרגיל</span>','arrow','icon-btn',{id:e.id}):'<div class="row-actions">'+(admin?action('decide','הכרעה','','text-btn',{id:m.id}):action('edit','תיקון','','text-btn',{id:m.id}))+action('audit','תיעוד','','text-btn',{id:m.id})+'</div>')+'</article>';
+}
+function home(){
+  const firstName=esc(state.user.name.split(' ')[0]);
+  const measured=new Set(state.rows.map(m=>m.exercise)).size;
+  const current=state.rows.filter(m=>m.date.startsWith(localDay().slice(0,7)));
+  const milestones=state.rows.filter(m=>m.milestone).length;
+  const stat=(i,n,label,tone)=>'<article class="stat"><span class="exercise-icon '+tone+'">'+icon(i,21)+'</span><div><strong>'+n+'</strong><small>'+label+'</small></div></article>';
+  return heading('היי '+firstName+',', 'זה המקום לראות כמה התקדמת ולתעד את האימון הבא.')+
+    '<section class="hero">'+architecture()+'<div class="hero-copy"><div class="hero-tag"><span></span> יומן ההתקדמות שלי</div><h2>סיימת אימון<span>?</span><br>תעד את התוצאה.</h2><p>אפשר לתעד סט, ריצה ואפילו ניסיון ראשון.</p>'+action('page','הזנת תוצאה','plus','btn primary',{page:'entry'})+'</div></section>'+
+    '<section class="stats" aria-label="המדידות שלי">'+stat('grid','<bdi>'+measured+' <span>/ 28</span></bdi>','תרגילים שנמדדו','strength')+stat('chart',current.length,'מדידות החודש','skill')+stat('trophy',milestones,'אבני דרך','engine')+'</section>'+
+    '<section class="home-sections"><div><header class="section-head"><div><h2>ארבעת תחומי האימון</h2><p>התרגילים והרמות של לוח APEX</p></div>'+action('page','כל התרגילים','arrow','text-btn',{page:'exercises'})+'</header><div class="domain-grid">'+Object.entries(domains).map(([d,label])=>{
+      const group=state.catalog.filter(e=>e.domain===d), n=group.filter(e=>own(e.id).length).length;
+      return '<button class="domain-card" data-act="domain" data-domain="'+d+'"><span class="exercise-icon '+tones[d]+'">'+icon(tones[d],22)+'</span><span class="domain-text"><strong>'+label+'</strong><small>'+n+' מתוך '+group.length+' תרגילים נמדדו</small></span>'+icon('arrow',17)+'</button>';
+    }).join('')+'</div></div><div><header class="section-head"><div><h2>מדידות אחרונות</h2><p>מה רשמת לאחרונה</p></div>'+action('page','ליומן','arrow','text-btn',{page:'history'})+'</header><div class="card recent">'+
+    (state.rows.length?state.rows.slice(-3).reverse().map(m=>rowCard(m,{compact:true})).join(''):placeholder('עוד אין מדידות','המדידה הראשונה שלך תופיע כאן.'))+'</div></div></section>'+
+    '<section class="baseline card"><span class="exercise-icon strength">'+icon('control')+'</span><div><h3>נקודת המוצא שלי</h3><p>'+measured+' מתוך 28 תרגילים כבר נמדדו</p></div><progress max="28" value="'+measured+'" aria-label="תרגילים שנמדדו"></progress>'+action('page',measured===28?'צפייה בתרגילים':'להשלמת נקודת המוצא','arrow','btn secondary',{page:measured===28?'exercises':'setup'})+'</section>';
+}
+function searchBox(value,placeholder='חיפוש תרגיל בעברית או באנגלית'){
+  return '<label class="searchbox">'+icon('search',19)+'<input data-filter="search" value="'+esc(value)+'" placeholder="'+placeholder+'" aria-label="'+placeholder+'"></label>';
+}
+const chips=selected=>'<div class="chips" aria-label="קטגוריות">'+[['','הכול'],...Object.entries(domains)].map(([key,label])=>action('filter-domain',label,'','chip '+(key===selected?'selected':''),{domain:key})).join('')+'</div>';
+function filtered(){
+  const q=state.search.trim().toLowerCase();
+  return state.catalog.filter(e=>(!state.domain||e.domain===state.domain)&&(!q||(e.he+' '+e.en).toLowerCase().includes(q)));
+}
+function exerciseList(selecting=false){
+  const list=filtered();
+  if(!list.length) return placeholder('לא נמצאו תרגילים','אפשר לשנות את החיפוש או את הקטגוריה.');
+  return list.map(e=>{
+    const recent=own(e.id).at(-1);
+    return '<button class="exercise-row" data-act="'+(selecting?'add':'exercise')+'" data-id="'+e.id+'">'+exIcon(e)+'<span><strong>'+esc(e.he)+'</strong><small dir="ltr">'+esc(longName(e))+'</small></span>'+
+      (recent?badge(recent):'<span class="quiet">טרם נמדד</span>')+icon(selecting?'plus':'arrow',18)+'</button>';
+  }).join('');
+}
+function exercisesPage(){
+  return heading('לוח התרגילים','28 תרגילים בארבעה תחומים. בחרו תרגיל לצפייה במדידות וברמות.')+'<div class="filters">'+searchBox(state.search)+chips(state.domain)+'</div><div class="card exercise-list" id="results">'+exerciseList()+'</div>';
+}
+function exercisePage(){
+  const ex=exBy(state.exercise), rows=own(ex.id), last=rows.at(-1), best=bestRaw(ex,rows);
+  return action('page','לכל התרגילים','back','text-btn back',{page:'exercises'})+heading(esc(ex.he),lit(ex.en),action('start-exercise','הזנת תוצאה','plus','btn primary',{id:ex.id}))+
+    '<div class="metric-grid">'+[['נקודת מוצא',rows[0]],['מדידה אחרונה',last],['שיא בר־השוואה',best]].map(([label,m])=>'<article class="card metric"><small>'+label+'</small><strong>'+value(ex,m)+'</strong><time>'+fmt(m?.date)+'</time>'+(m?badge(m):'<span class="quiet">טרם נמדד</span>')+'</article>').join('')+'</div>'+
+    '<section class="card block"><h2>קריטריונים לפי הלוח</h2><div class="criteria">'+ex.criteria.map((s,i)=>'<div><span class="badge level l-'+letters[i].toLowerCase()+'">'+letters[i]+'</span><span dir="ltr">'+esc(s)+'</span></div>').join('')+'</div></section>'+
+    '<section class="card block"><h2>המדידות שלי</h2>'+(rows.length?[...rows].reverse().map(m=>rowCard(m)).join(''):placeholder('טרם נמדד','אפשר להזין תוצאה בכל רמה.'))+'</section>';
+}
+function historyRows(){
+  const ids=new Set(filtered().map(e=>e.id));
+  const rows=state.rows.filter(m=>ids.has(m.exercise)&&(!state.from||m.date>=state.from)&&(!state.to||m.date<=state.to)).reverse();
+  return rows.length?rows.map(m=>rowCard(m)).join(''):placeholder('אין מדידות בתצוגה','אפשר לשנות את הסינון או להזין תוצאה.');
+}
+function history(){
+  return heading('יומן מדידות','כל התוצאות שלך, לפי תאריך הביצוע.',action('page','הזנת תוצאה','plus','btn primary',{page:'entry'}))+
+    '<div class="filters">'+searchBox(state.search)+chips(state.domain)+'<div class="date-filters"><label>מתאריך<input type="date" data-filter="from" value="'+esc(state.from)+'"></label><label>עד תאריך<input type="date" data-filter="to" value="'+esc(state.to)+'"></label></div></div><div id="results" class="card">'+historyRows()+'</div>';
+}
+const option=(key,title,active)=>'<option value="'+esc(key)+'" '+(active===key?'selected':'')+'>'+esc(title)+'</option>';
+function renderField(f,v,key){
+  const id=key+'-'+f.key;
+  if(f.kind==='flag') return '<label class="check"><input type="checkbox" id="'+id+'" name="'+f.key+'" '+(v===true?'checked':'')+'><span>'+f.label+'</span></label>';
+  const required=f.optional?'':'required';
+  if(f.kind==='select') return '<label for="'+id+'">'+f.label+'<select id="'+id+'" name="'+f.key+'" '+required+'>'+option('','בחירה',v)+Object.entries(f.options).map(([k,label])=>option(k,label,v)).join('')+'</select></label>';
+  const display=f.kind==='time'&&typeof v==='number'?clock(v):v;
+  return '<label for="'+id+'">'+f.label+(f.optional?' <small class="quiet">(רשות)</small>':'')+'<span class="unit-input"><input id="'+id+'" name="'+f.key+'" inputmode="'+(f.kind==='time'?'text':f.step===1?'numeric':'decimal')+'" dir="ltr" '+required+' value="'+esc(display)+'" '+(f.kind==='time'?'placeholder="4:45"': 'type="number" min="'+f.min+'" max="'+f.max+'" step="'+f.step+'"')+'><span>'+esc(f.unit)+'</span></span></label>';
+}
+function measureFields(ex,row){
+  const v=row.values??{};
+  return '<div class="field-grid">'+fields(ex,v).map(f=>renderField(f,v[f.key],row.id)).join('')+
+    (ex.id==='amrap'&&v.protocol==='modified'?'<label>הרכב הסבב<input name="composition" maxlength="240" required value="'+esc(typeof v.composition==='string'?v.composition:'')+'"></label>':'')+'</div>'+
+    '<details class="optional" '+(row.notes||row.milestone?'open':'')+'><summary>הערה או אבן דרך</summary><div class="field-grid"><label>הערה <small>(רשות)</small><input name="notes" maxlength="800" value="'+esc(row.notes)+'"></label><label>אבן דרך <small>(רשות)</small><input name="milestone" maxlength="160" value="'+esc(row.milestone)+'" placeholder="למשל: מתח ראשון"></label></div></details>';
+}
+function drafts(){
+  return state.drafts.length?state.drafts.map(row=>{const ex=exBy(row.exercise);return '<form class="card draft" data-form="draft" data-id="'+row.id+'" novalidate><header>'+exIcon(ex)+'<div><h3>'+esc(ex.he)+'</h3><small dir="ltr">'+esc(longName(ex))+'</small></div>'+action('remove','<span class="sr-only">הסרת מדידה</span>','x','icon-btn',{id:row.id})+'</header>'+measureFields(ex,row)+(row.error?'<p class="form-error" role="alert">'+esc(row.error)+'</p>':'')+'</form>'}).join(''):placeholder('בחרו תרגיל כדי להתחיל','אפשר להוסיף כמה מדידות באותה שמירה.');
+}
+function entry(setup=false){
+  const n=new Set(state.rows.map(m=>m.exercise)).size;
+  return heading(setup?'נקודת המוצא שלי':'הזנת תוצאה',setup?'אפשר לבחור רק תרגילים שכבר ביצעת ולחזור להשלמה בכל זמן.':'בחרו תאריך ותרגיל, והזינו את התוצאה כפי שביצעתם אותה.')+
+    (setup?'<div class="info-banner">'+icon('lock',18)+' מנהל המכון יכול לראות את המדידות שלך. '+n+' מתוך 28 תרגילים כבר נמדדו.</div>':'')+
+    '<label class="entry-date card"><span>'+icon('calendar',19)+' תאריך הביצוע</span><input id="entry-date" type="date" max="'+localDay()+'" value="'+esc(state.when)+'" aria-label="תאריך הביצוע"></label>'+
+    '<div class="entry-layout"><section><div class="section-head"><h2>בחירת תרגיל</h2></div><div class="filters">'+searchBox(state.search)+chips(state.domain)+'</div><div id="results" class="card exercise-list picker">'+exerciseList(true)+'</div></section><section><div class="section-head"><h2>המדידות להזנה</h2></div><div id="drafts">'+drafts()+'</div><div class="sticky-actions">'+
+    action('save',state.saving?'שומר…':'שמירת מדידות','check','btn primary',{count:state.drafts.length})+(setup?action('finish','סיום ומעבר לבית','arrow','btn secondary'):'')+'</div></section></div>';
+}
+function profile(){
+  return heading('הפרופיל שלי','ניהול פרטי החשבון וההעדפות שלך.')+
+    '<form class="card block profile-form" data-form="profile"><div class="form-error" role="alert"></div><label>שם לתצוגה<input name="name" value="'+esc(state.user.name)+'" maxlength="80" required></label><label>שם משתמש<input value="'+esc(state.user.username)+'" readonly></label><label>אימייל לשחזור<input value="'+esc(state.user.email)+'" readonly></label>'+
+    (state.user.role==='member'?'<label>משקל גוף נוכחי (ק״ג)<input type="number" name="body" min="1" max="500" step=".01" value="'+esc(state.user.body)+'"></label><p class="quiet">המשקל ישמש למילוי ראשוני במדידות עתידיות.</p>':'')+
+    '<button class="btn primary">'+icon('check',18)+'שמירה</button>'+action('logout','יציאה מהחשבון','logout','btn secondary')+'</form>';
+}
+
+
+function adminReport(){
+  const report=state.report;
+  const [year,key]=state.period.split('-');
+  const quarterly=key.startsWith('Q');
+  const controls='<form class="card report-controls" data-form="period"><label>תקופה<select name="kind">'+option('month','חודש',quarterly?'quarter':'month')+option('quarter','רבעון',quarterly?'quarter':'month')+'</select></label><label>שנה<input name="year" type="number" min="2000" max="2099" value="'+year+'" required></label><label>חודש או רבעון<select name="part">'+(quarterly?[1,2,3,4].map(i=>option('Q'+i,'רבעון '+i,key)).join(''):Array.from({length:12},(_,i)=>{const k=String(i+1).padStart(2,'0');return option(k,fmt(year+'-'+k+'-01',{month:'long'}),key)}).join(''))+'</select></label><button class="btn secondary">הצגת תקופה</button></form>';
+  return heading('דוח התקדמות',report?rangeText(report.range):'סקירת ההתקדמות של חברי הקהילה',action('page','קישורי הצטרפות','link','btn secondary',{page:'invite'}))+
+    controls+(report?'<section class="manager-choice card"><span class="exercise-icon engine">'+icon('trophy')+'</span><div><h2>בחירת מנהל המכון לתקופה</h2>'+
+    (report.choice?'<strong>'+esc(report.choice.name)+'</strong><p>'+esc(report.choice.reason)+' · '+fmt(report.choice.changed_at)+'</p>'+
+      (report.choice.corrected?'<p class="warning">מדידה תומכת תוקנה מאז הבחירה.</p>':'')+(report.choice.evidence.length?'<p>'+report.choice.evidence.length+' מדידות תומכות · לצפייה יש לפתוח את פרופיל המתאמן</p>':''):'<p>טרם נבחר</p>')+
+    (report.history.length?'<details><summary>בחירות קודמות</summary>'+report.history.map(h=>'<p><strong>'+esc(h.name)+'</strong> · '+esc(h.reason)+' · '+fmt(h.changed_at)+'</p>').join('')+'</details>':'')+'</div>'+
+    (report.choice?action('member','פתיחת מדידות','arrow','btn secondary',{id:report.choice.owner}):'')+'</section>'+
+    '<section class="card block"><header class="section-head"><div><h2>מתאמנים והתקדמות</h2><p>הדירוג מחושב לפי מספר תרגילים שעלו רמה, ואז לפי סך המדרגות.</p></div></header>'+
+    '<div class="report-filters">'+searchBox(state.search,'חיפוש לפי שם')+'<label>קטגוריה<select data-report="domain">'+option('','כל הקטגוריות',state.reportFilter.domain??'')+Object.entries(domains).map(([key,label])=>option(key,label,state.reportFilter.domain)).join('')+'</select></label>'+
+    '<label>תרגיל<select data-report="exercise">'+option('','כל התרגילים',state.reportFilter.exercise??'')+state.catalog.filter(e=>!state.reportFilter.domain||e.domain===state.reportFilter.domain).map(e=>option(e.id,e.he,state.reportFilter.exercise)).join('')+'</select></label><label class="check"><input type="checkbox" data-report="pending" '+(state.reportFilter.pending?'checked':'')+'> ממתינים להכרעה</label></div><div id="report-results">'+reportRows()+'</div></section>':state.loadError?placeholder('הדוח לא נטען',esc(state.loadError),action('page','טעינה מחדש','','btn secondary',{page:'report'})):'<p class="info-banner">טוען את הדוח…</p>');
+}
+function reportRows(){
+  const list=state.report.candidates.filter(p=>(!state.reportFilter.pending||p.pending)&&p.name.toLowerCase().includes(state.search.trim().toLowerCase()));
+  if(!list.length) return placeholder('אין מתאמנים להצגה','אפשר לשנות את הסינון.');
+  return '<div class="table-scroll"><table><thead><tr><th>מקום</th><th>מתאמן</th><th>תרגילים שעלו</th><th>מדרגות</th><th>נמדדו בתקופה</th><th>ללא שיוך</th></tr></thead><tbody>'+
+    list.map(p=>'<tr><td>'+p.place+'</td><td>'+action('member',esc(p.name),'','text-btn',{id:p.id})+(!p.hasMeasurements?'<small class="quiet">טרם נמדד</small>':'')+'</td><td>'+p.up+'</td><td>'+p.steps+'</td><td>'+p.measured+'</td><td>'+p.pending+'</td></tr>').join('')+'</tbody></table></div>';
+}
+function member(){
+  const {person,rows,range}=state.member;
+  const chosen=state.report?.choice?.owner===person.id;
+  const all=state.catalog.filter(ex=>(!state.detailFilter.domain||state.detailFilter.domain===ex.domain)&&(!state.detailFilter.exercise||state.detailFilter.exercise===ex.id));
+  return action('page','לדוח הקהילה','back','text-btn back',{page:'report'})+
+    heading(esc(person.name),rangeText(range),action('choose',chosen?'עדכון הבחירה לתקופה':'בחירה לתקופה','trophy','btn primary'))+
+    (chosen&&state.report.choice.evidence.length?'<section class="card block"><h2>המדידות שעליהן מבוססת הבחירה</h2>'+
+      rows.filter(m=>state.report.choice.evidence.some(e=>e.id===m.id)).map(m=>rowCard(m,{admin:true})).join('')+'</section>':'')+
+    '<div class="report-filters member-filters"><label>קטגוריה<select data-detail="domain">'+option('','כל הקטגוריות',state.detailFilter.domain??'')+Object.entries(domains).map(([key,label])=>option(key,label,state.detailFilter.domain)).join('')+'</select></label><label>תרגיל<select data-detail="exercise">'+option('','כל התרגילים',state.detailFilter.exercise??'')+all.map(e=>option(e.id,e.he,state.detailFilter.exercise)).join('')+'</select></label><label class="check"><input type="checkbox" data-detail="pending" '+(state.detailFilter.pending?'checked':'')+'> ממתינים להכרעה בתקופה</label></div>'+
+    '<div class="member-exercises">'+(all.map(ex=>{
+      const moves=rows.filter(m=>m.exercise===ex.id), t=details(ex,moves,range);
+      if(state.detailFilter.pending&&!t.period.some(m=>effective(m)==='pending')) return '';
+      if(!moves.length) return '<article class="card member-unmeasured">'+exIcon(ex)+'<strong>'+esc(ex.he)+'</strong><span class="quiet">טרם נמדד</span></article>';
+      const brief=(label,m)=>'<div><small>'+label+'</small><strong>'+value(ex,m)+'</strong><time>'+fmt(m?.date)+'</time>'+(m?badge(m):'')+'</div>';
+      return '<details class="card member-exercise" '+(state.detailFilter.exercise?'open':'')+'><summary>'+exIcon(ex)+'<strong>'+esc(ex.he)+'</strong><span class="quiet">'+moves.length+' מדידות</span></summary><div class="member-inner"><div class="member-metrics">'+[
+        ['נקודת מוצא',t.first],['אחרונה לפני התקופה',t.lastBefore],['שיא בר־השוואה לפני התקופה',t.bestBefore],['אחרונה בתקופה',t.latest],['שיא בר־השוואה בתקופה',t.best],['אחרונה עד היום',t.current]
+      ].map(([s,m])=>brief(s,m)).join('')+'</div>'+(t.change&&t.change.change!==0?'<p class="info-banner">'+(t.change.change>0?'שיפור של ':'ירידה של ')+lit(Math.abs(t.change.change))+' '+esc(t.change.unit)+' בביצוע בר־השוואה</p>':'')+
+        '<h3>כל המדידות</h3>'+[...moves].reverse().map(m=>rowCard(m,{admin:true})).join('')+'</div></details>';
+    }).join('')||placeholder('אין תרגילים להצגה','אפשר לשנות את הסינון.'))+'</div>';
+}
+function invite(){
+  return heading('הזמנת מתאמנים','שלחו את הקישור בקבוצת הוואטסאפ של המועדון או באופן אישי.')+
+    '<div class="card block invite-box"><span class="exercise-icon strength">'+icon('link')+'</span><h2>קישור הצטרפות לקהילה</h2>'+
+    (state.invitation?.url?'<label>קישור פעיל<input id="invite-url" dir="ltr" readonly value="'+esc(state.invitation.url)+'"></label><div class="inline-actions">'+action('copy','העתקת קישור','link','btn primary')+
+    '<a class="btn secondary" href="https://wa.me/?text='+encodeURIComponent('מצטרפים ליומן ההתקדמות של APEX '+state.invitation.url)+'" rel="noopener noreferrer" target="_blank">שיתוף בוואטסאפ</a></div><p class="quiet">חידוש הקישור מבטל את הקישור הקודם. חשבונות קיימים יישארו פעילים.</p>'+action('rotate-confirm','חידוש קישור','','text-btn'):state.invitation?action('rotate','יצירת קישור','plus','btn primary'):state.loadError?'<p class="form-error">'+esc(state.loadError)+'</p>':'<p class="quiet">טוען…</p>')+'</div>';
+}
+function render(){
+  if(!state.user){app.innerHTML=auth();return}
+  const pages={home,exercises:exercisesPage,history,profile,report:adminReport,member,invite,exercise:exercisePage,entry:()=>entry(false),setup:()=>entry(true)};
+  app.innerHTML=shell((pages[state.page]??home)());
+}
+let pageSequence=0;
+async function go(page,{keep=false}={}){
+  const instance=++pageSequence;
+  state.page=page;
+  state.loadError='';
+  if(!keep){state.search='';state.domain='';state.from='';state.to=''}
+  if(page==='report') state.report=null;
+  if(page==='invite') state.invitation=null;
+  render();
+  window.scrollTo(0,0);
+  try{
+    if(page==='report'){
+      const report=await api('report',{period:state.period,...state.reportFilter});
+      if(instance===pageSequence){state.report=report;render()}
+    }
+    if(page==='invite'){
+      const invitation=await api('invite');
+      if(instance===pageSequence){state.invitation=invitation;render()}
+    }
+  }catch(error){if(instance===pageSequence){state.loadError=error.message;render()}}
+}
+async function afterAuth(user){
+  state.user=user;
+  state.rows=[];
+  state.drafts=[];
+  state.when=localDay();
+  if(user.role==='admin'){await go('report');return}
+  state.rows=(await api('list')).rows;
+  await go(user.setup?'home':'setup');
+}
+function draftFrom(ex){
+  const row={id:crypto.randomUUID(),exercise:ex.id,values:{}};
+  if(ex.domain==='Strength'&&state.user.body) row.values.body=state.user.body;
+  return row;
+}
+function updateResults(){
+  const out=document.querySelector('#results');
+  if(state.page==='report'){
+    document.querySelector('#report-results').innerHTML=reportRows();
+  }else if(out){
+    out.innerHTML=state.page==='history'?historyRows():exerciseList(['setup','entry'].includes(state.page));
+  }
+}
+function editValue(form,row){
+  const input=new FormData(form);
+  for(const f of fields(exBy(row.exercise),row.values)){
+    if(form.elements.namedItem(f.key)) row.values[f.key]=f.kind==='flag'?input.has(f.key):input.get(f.key);
+  }
+  if(input.has('composition')) row.values.composition=input.get('composition');
+  row.notes=input.get('notes');
+  row.milestone=input.get('milestone');
+}
+function editor(row){
+  const e=exBy(row.exercise);
+  showDialog(dialogHead('תיקון '+esc(e.he))+'<form data-form="edit" data-id="'+row.id+'"><p class="quiet">הגרסה הקודמת תישמר בתיעוד המדידה.</p><div class="form-error" role="alert"></div>'+
+    '<label>תאריך הביצוע<input type="date" name="date" required max="'+localDay()+'" value="'+esc(row.date)+'"></label><div class="edit-fields">'+measureFields(e,row)+'</div><button class="btn primary">'+icon('check',18)+' שמירת תיקון</button></form>');
+}
+let editing;
+async function saveDrafts(){
+  if(state.saving) return;
+  if(!state.drafts.length){toast('צריך לבחור לפחות תרגיל אחד',true);return}
+  const attempt=[...state.drafts];
+  for(const form of document.querySelectorAll('[data-form="draft"]')){
+    const row=attempt.find(d=>d.id===form.dataset.id);
+    editValue(form,row);
+  }
+  state.saving=true;
+  const button=document.querySelector('[data-act="save"]');
+  if(button){button.disabled=true;button.setAttribute('aria-busy','true');button.textContent='שומר…'}
+  let saved=0;
+  const performed=state.when;
+  for(const row of attempt){
+    try{
+      await api('create',{...row,date:performed});
+      state.drafts=state.drafts.filter(r=>r.id!==row.id);
+      saved++;
+    }catch(error){row.error=error.message}
+  }
+  state.saving=false;
+  if(saved){
+    try{state.rows=(await api('list')).rows}catch{toast('התוצאות נשמרו. כדאי לרענן כדי לראות אותן ביומן',true)}
+  }
+  render();
+  const remaining=attempt.length-saved;
+  if(remaining) toast((saved?saved+' מדידות נשמרו. ':'')+remaining+' מדידות עדיין דורשות פעולה',true);
+  else toast(saved===1?'המדידה נשמרה':saved+' מדידות נשמרו');
+}
+async function adminMember(id){
+  const memberData=await api('member',{owner:id,period:state.period});
+  state.member=memberData;
+  state.detailFilter={...state.reportFilter};
+  await go('member');
+}
+async function reloadMember(){
+  state.member=await api('member',{owner:state.member.person.id,period:state.period});
+  render();
+}
+async function click(button){
+  const {act,id,page,role,domain}=button.dataset;
+  switch(act){
+    case 'close':modal.close();break;
+    case 'page':await go(page);break;
+    case 'domain':state.search='';state.domain=domain;await go('exercises',{keep:true});break;
+    case 'filter-domain':{
+      state.domain=domain;
+      updateResults();
+      for(const chip of document.querySelectorAll('[data-act="filter-domain"]')) chip.classList.toggle('selected',chip.dataset.domain===domain);
+      break;
+    }
+    case 'exercise':state.exercise=id;await go('exercise',{keep:true});break;
+    case 'start-exercise':state.drafts.push(draftFrom(exBy(id)));await go('entry');break;
+    case 'add':{
+      const row=draftFrom(exBy(id));state.drafts.push(row);
+      document.querySelector('#drafts').innerHTML=drafts();
+      const added=document.querySelector('[data-form="draft"][data-id="'+row.id+'"]');
+      added.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+      added.querySelector('input, select')?.focus({preventScroll:true});
+      break;
+    }
+    case 'remove':state.drafts=state.drafts.filter(r=>r.id!==id);document.querySelector('#drafts').innerHTML=drafts();break;
+    case 'save':await saveDrafts();break;
+    case 'finish':
+      if(state.saving) break;
+      if(state.drafts.length){
+        showDialog(dialogHead('סיום הגדרת נקודת מוצא')+'<p>יש מדידות פתוחות. אפשר לשמור אותן עכשיו או לחזור אליהן בהמשך הביקור.</p><div class="inline-actions">'+action('close','חזרה למדידות','','btn primary')+action('finish-now','מעבר לבית','','btn secondary')+'</div>');
+        break;
+      }
+    case 'finish-now':state.user=(await api('profile',{setup:true})).user;if(modal.open) modal.close();await go('home');break;
+    case 'edit':editing=structuredClone(state.rows.find(r=>r.id===id));editor(editing);break;
+    case 'audit':{
+      const data=await api('audit',{id});
+      const m=(state.member?.rows??state.rows).find(r=>r.id===id)??state.rows.find(r=>r.id===id);
+      const ex=exBy(m.exercise);
+      showDialog(dialogHead('תיעוד המדידה')+
+        '<h3>תיקונים</h3>'+(data.history.map(r=>'<article class="audit-entry"><strong>'+fmt(r.changed_at)+' · '+esc(r.editor_name??'מתאמן')+'</strong><p>ביצוע קודם '+fmt(r.snapshot.date)+' · '+value(ex,r.snapshot)+' · '+badge(r.snapshot)+'</p><p>'+esc(r.snapshot.notes)+(r.snapshot.milestone?' · ★ '+esc(r.snapshot.milestone):'')+'</p></article>').join('')||'<p class="quiet">טרם נרשמו תיקונים.</p>')+
+        '<h3>הכרעות מנהל</h3>'+(data.decisions.map(d=>'<article class="audit-entry"><strong>'+fmt(d.changed_at)+' · '+esc(d.editor_name??'מנהל המכון')+'</strong><p>'+lit(d.level)+' · '+esc(d.reason)+'</p><p dir="ltr">'+esc(d.criterion)+'</p></article>').join('')||'<p class="quiet">טרם נרשמו הכרעות.</p>'));
+      break;
+    }
+    case 'member':await adminMember(id);break;
+    case 'decide':{
+      const m=state.member.rows.find(r=>r.id===id),ex=exBy(m.exercise);
+      showDialog(dialogHead('הכרעת מנהל')+'<p>'+esc(ex.he)+' · '+fmt(m.date)+' · '+value(ex,m)+'</p><p class="quiet">'+esc(m.reason)+'</p><div class="criteria">'+ex.criteria.map((c,i)=>'<div><b>'+letters[i]+'</b><span dir="ltr">'+esc(c)+'</span></div>').join('')+'</div>'+
+        '<form data-form="decide" data-id="'+id+'" data-revision="'+m.revision+'"><div class="form-error" role="alert"></div><label>בחירת רמה<select name="level" required>'+option('','בחירה','')+letters.map(a=>option(a,a,m.decision?.level)).join('')+'</select></label><label>נימוק<textarea name="reason" maxlength="500" required>'+esc(m.decision?.reason)+'</textarea></label><button class="btn primary">שמירת הכרעה</button></form>');
+      break;
+    }
+    case 'choose':{
+      const current=state.report?.choice?.owner===state.member.person.id?state.report.choice:null;
+      showDialog(dialogHead('בחירת מנהל המכון')+'<p>'+esc(state.member.person.name)+' · '+rangeText(state.member.range)+'</p>'+
+        '<form data-form="choose"><div class="form-error" role="alert"></div><label>נימוק לבחירה<textarea name="reason" maxlength="800" required>'+esc(current?.reason)+'</textarea></label><fieldset><legend>מדידות תומכות (רשות)</legend>'+
+        (state.member.rows.length?'<div class="evidence">'+[...state.member.rows].reverse().map(m=>'<label class="check"><input type="checkbox" name="evidence" value="'+m.id+'" '+(current?.evidence.some(e=>e.id===m.id)?'checked':'')+'><span>'+fmt(m.date)+' · '+esc(exBy(m.exercise).he)+' · '+value(exBy(m.exercise),m)+'</span></label>').join('')+'</div>':'<p class="quiet">טרם הוזנו מדידות.</p>')+'</fieldset><button class="btn primary">שמירת הבחירה</button></form>');
+      break;
+    }
+    case 'copy':await navigator.clipboard.writeText(state.invitation.url);toast('קישור ההצטרפות הועתק');break;
+    case 'rotate-confirm':showDialog(dialogHead('חידוש קישור הצטרפות')+'<p>לאחר החידוש, קישור ההזמנה הישן יפסיק לעבוד.</p><div class="inline-actions">'+action('rotate','חידוש קישור','link','btn primary')+action('close','ביטול','','btn secondary')+'</div>');break;
+    case 'rotate':state.invitation=await api('invite-rotate');if(modal.open) modal.close();render();toast('קישור ההצטרפות נוצר');break;
+    case 'auth-recover':state.mode='recover';state.authNotice='';render();break;
+    case 'auth-login':state.mode='login';state.authNotice='';render();break;
+    case 'demo':await afterAuth((await api('demo',{role})).user);break;
+    case 'logout':await api('logout');pageSequence++;state.user=null;state.member=null;state.report=null;state.invitation=null;state.mode='login';render();break;
+  }
+}
+document.addEventListener('click',async event=>{
+  const button=event.target.closest('[data-act]');
+  if(!button||button.disabled) return;
+  try{await click(button)}catch(error){toast(error.message,true)}
+});
+document.addEventListener('input',event=>{
+  const el=event.target;
+  if(el.dataset.filter){state[el.dataset.filter]=el.value;updateResults()}
+  if(el.id==='entry-date') state.when=el.value;
+  const form=el.closest('[data-form="draft"],[data-form="edit"]');
+  if(form){
+    const draft=form.dataset.form==='edit'?editing:state.drafts.find(r=>r.id===form.dataset.id);
+    editValue(form,draft);
+    if(el.name==='variant'||el.name==='protocol'){
+      if(form.dataset.form==='edit') form.querySelector('.edit-fields').innerHTML=measureFields(exBy(draft.exercise),draft);
+      else document.querySelector('#drafts').innerHTML=drafts();
+      document.querySelector('[data-id="'+draft.id+'"] [name="'+el.name+'"]')?.focus();
+    }
+  }
+});
+document.addEventListener('change',async event=>{
+  const el=event.target;
+  if(el.dataset.report){
+    const k=el.dataset.report;
+    state.reportFilter[k]=k==='pending'?el.checked:el.value;
+    if(k==='domain') state.reportFilter.exercise='';
+    try{state.report=await api('report',{period:state.period,...state.reportFilter});if(state.page==='report') render()}catch(error){toast(error.message,true)}
+  }
+  if(el.dataset.detail){
+    const k=el.dataset.detail;
+    state.detailFilter[k]=k==='pending'?el.checked:el.value;
+    if(k==='domain') state.detailFilter.exercise='';
+    render();
+  }
+  if(el.name==='kind'&&el.form?.dataset.form==='period'){
+    state.period=el.form.elements.year.value+'-'+(el.value==='quarter'?'Q1':'01');
+    await go('report',{keep:true});
+  }
+});
+document.addEventListener('submit',async event=>{
+  const form=event.target;
+  if(!form.dataset.form) return;
+  event.preventDefault();
+  if(form.dataset.form==='draft') return;
+  const formData=new FormData(form), data=Object.fromEntries(formData);
+  const submit=form.querySelector('button:not([type="button"])');
+  const errorNode=form.querySelector('.form-error');
+  if(submit) submit.disabled=true;
+  if(errorNode) errorNode.textContent='';
+  try{
+    switch(form.dataset.form){
+      case 'auth':{
+        const mode=state.mode;
+        const response=await api(mode,{...data,invite:url.searchParams.get('invite'),token:url.searchParams.get('reset')});
+        if(response.user){historyReplace();await afterAuth(response.user)}
+        else{
+          state.mode='login';
+          state.authNotice=mode==='reset'?'הסיסמה עודכנה. אפשר להתחבר עכשיו.':'אם קיים חשבון עם האימייל הזה, קישור לאיפוס יישלח אליו.';
+          historyReplace();render();
+        }break;
+      }
+      case 'profile':state.user=(await api('profile',data)).user;render();toast('הפרופיל נשמר');break;
+      case 'edit':{
+        editValue(form,editing);
+        await api('edit',{...editing,date:data.date});
+        state.rows=(await api('list')).rows;
+        modal.close();render();toast('התיקון נשמר');break;
+      }
+      case 'period':state.period=data.year+'-'+data.part;await go('report',{keep:true});break;
+      case 'decide':await api('decide',{...data,id:form.dataset.id,revision:Number(form.dataset.revision)});modal.close();await reloadMember();toast('הכרעת המנהל נשמרה');break;
+      case 'choose':
+        await api('choose',{owner:state.member.person.id,period:state.period,reason:data.reason,evidence:formData.getAll('evidence')});
+        state.report=await api('report',{period:state.period,...state.reportFilter});
+        modal.close();render();toast('בחירת המנהל נשמרה');break;
+    }
+  }catch(error){if(errorNode) errorNode.textContent=error.message;else toast(error.message,true)}
+  finally{if(submit) submit.disabled=false}
+});
+function historyReplace(){window.history.replaceState({},'',location.href.split('?')[0])}
+try{
+  const [session,catalog]=await Promise.all([api('session'),Promise.resolve(previewCatalog)]);
+  state.catalog=catalog;state.demo=session.demo;
+  if(location.pathname==='/demo'&&state.demo&&!session.user) await afterAuth((await api('demo',{role:'member'})).user);
+  else if(session.user&&state.mode==='login') await afterAuth(session.user);
+  else render();
+}catch(error){app.innerHTML='<main class="loading">'+logo()+'<p role="alert">'+esc(error.message)+'</p><a href="/">טעינה מחדש</a></main>'}
+
+</script>
+</body>
+</html>
